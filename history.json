@@ -1,5 +1,117 @@
 {
   "records": {
+    "04b979d622c5f824": {
+      "first_seen": "2026-11-30T08:14:03.156893",
+      "last_pushed": "2026-11-30T08:14:03.156893",
+      "push_count": 1,
+      "last_score": 6,
+      "title": "ArcZip：更关心「下一步」的解压工具",
+      "source": "少数派"
+    },
+    "71b92cf1cdf9ad6e": {
+      "first_seen": "2026-11-30T08:14:03.156891",
+      "last_pushed": "2026-11-30T08:14:03.156891",
+      "push_count": 1,
+      "last_score": 4,
+      "title": "最后还是买了 a7c2 28 60 套机，另外买了 24-50 G 镜头，还想再买个索尼 20-70",
+      "source": "V2EX"
+    },
+    "420d2719b24d627d": {
+      "first_seen": "2026-11-30T08:14:03.156890",
+      "last_pushed": "2026-11-30T08:14:03.156890",
+      "push_count": 1,
+      "last_score": 4,
+      "title": "想知道现在大学软件工程专业还教编程吗",
+      "source": "V2EX"
+    },
+    "d0a0bd409bf92360": {
+      "first_seen": "2026-11-30T08:14:03.156888",
+      "last_pushed": "2026-11-30T08:14:03.156888",
+      "push_count": 1,
+      "last_score": 4,
+      "title": "失业了，经济下行，整了个套圈游戏玩玩，欢迎各位厉评",
+      "source": "V2EX"
+    },
+    "9abb28a646223d2d": {
+      "first_seen": "2026-11-30T08:14:03.156887",
+      "last_pushed": "2026-11-30T08:14:03.156887",
+      "push_count": 1,
+      "last_score": 4,
+      "title": "关于“婚姻和性义务”",
+      "source": "V2EX"
+    },
+    "7eb7209ee6008fd5": {
+      "first_seen": "2026-11-30T08:14:03.156885",
+      "last_pushed": "2026-11-30T08:14:03.156885",
+      "push_count": 1,
+      "last_score": 4,
+      "title": "gemini 怎么读？",
+      "source": "V2EX"
+    },
+    "7005da2ac4284684": {
+      "first_seen": "2026-11-30T08:14:03.156882",
+      "last_pushed": "2026-11-30T08:14:03.156882",
+      "push_count": 1,
+      "last_score": 4,
+      "title": "个人观点：黎曼猜想的解决预示着，大模型战争的第一阶段以西大胜利而结束。",
+      "source": "V2EX"
+    },
+    "15d11656b8afd49c": {
+      "first_seen": "2026-11-30T08:14:03.156880",
+      "last_pushed": "2026-11-30T08:14:03.156880",
+      "push_count": 1,
+      "last_score": 4,
+      "title": "开智以后绝对不会买的衣服是什么",
+      "source": "V2EX"
+    },
+    "7736aae64812ded4": {
+      "first_seen": "2026-11-30T08:14:03.156878",
+      "last_pushed": "2026-11-30T08:14:03.156878",
+      "push_count": 1,
+      "last_score": 4,
+      "title": "做了个纯离线不联网的 iOS 中文输入法 Lokey，支持 26 键/9 键/双拼/滑行，抽 10 ",
+      "source": "V2EX"
+    },
+    "5f93187e0d0f9438": {
+      "first_seen": "2026-11-30T08:14:03.156876",
+      "last_pushed": "2026-11-30T08:14:03.156876",
+      "push_count": 1,
+      "last_score": 5,
+      "title": "[HyperAPI 中转站]新老用户们来领鸡蛋了，评论留 ID，送$15 体验额度",
+      "source": "V2EX"
+    },
+    "5cbb684a6e422f69": {
+      "first_seen": "2026-11-30T08:14:03.156875",
+      "last_pushed": "2026-11-30T08:14:03.156875",
+      "push_count": 1,
+      "last_score": 5,
+      "title": "派早报：Anthropic 否认 Claude 故意破坏行为",
+      "source": "少数派"
+    },
+    "1f9ac0af126fe76b": {
+      "first_seen": "2026-11-30T08:14:03.156872",
+      "last_pushed": "2026-11-30T08:14:03.156872",
+      "push_count": 1,
+      "last_score": 5,
+      "title": "思维导图：要自己「画」，不要「读」别人的",
+      "source": "少数派"
+    },
+    "32bf78f739fa4479": {
+      "first_seen": "2026-11-30T08:14:03.156869",
+      "last_pushed": "2026-11-30T08:14:03.156869",
+      "push_count": 1,
+      "last_score": 6,
+      "title": "AI 全面接手编程工作后，感觉工作越来越无聊了",
+      "source": "V2EX"
+    },
+    "e576b8da756fab37": {
+      "first_seen": "2026-11-30T08:14:03.156860",
+      "last_pushed": "2026-11-30T08:14:03.156860",
+      "push_count": 1,
+      "last_score": 7,
+      "title": "从「存起来」到「跑起来」：如何用 AI 卡片工作台盘活你的旧笔记？",
+      "source": "少数派"
+    },
     "8aabeb1a69ebaa7e": {
       "first_seen": "2026-11-29T07:21:49.317566",
       "last_pushed": "2026-11-29T07:21:49.317566",
@@ -15887,120 +15999,8 @@
       "last_score": 5,
       "title": "把面试变成一场「开卷推理」：我的全流程备战与复盘 SOP",
       "source": "少数派"
-    },
-    "96488539b6bc5791": {
-      "first_seen": "2026-06-22T05:29:33.920777",
-      "last_pushed": "2026-06-22T05:29:33.920777",
-      "push_count": 1,
-      "last_score": 4,
-      "title": "给侄子挑选笔记本电脑， 5000 以内，主要打游戏，推荐下。。",
-      "source": "V2EX"
-    },
-    "870a6f563e552662": {
-      "first_seen": "2026-06-22T05:29:33.920774",
-      "last_pushed": "2026-06-22T05:29:33.920774",
-      "push_count": 1,
-      "last_score": 4,
-      "title": "[送码] Trezzi - 管理你所有银行存单的 App",
-      "source": "V2EX"
-    },
-    "93dfbb80f1f18edb": {
-      "first_seen": "2026-06-22T05:29:33.920771",
-      "last_pushed": "2026-06-22T05:29:33.920771",
-      "push_count": 1,
-      "last_score": 4,
-      "title": "消灭财富还得大 A， 4000 多家跌了一个多月",
-      "source": "V2EX"
-    },
-    "36bce0cebb4ac1db": {
-      "first_seen": "2026-06-22T05:29:33.920768",
-      "last_pushed": "2026-06-22T05:29:33.920768",
-      "push_count": 1,
-      "last_score": 4,
-      "title": "你们找女朋友会找那种有小团体的么",
-      "source": "V2EX"
-    },
-    "79840b1f5d012513": {
-      "first_seen": "2026-06-22T05:29:33.920764",
-      "last_pushed": "2026-06-22T05:29:33.920764",
-      "push_count": 1,
-      "last_score": 4,
-      "title": "餐饮店油烟气非常大要怎么处理好",
-      "source": "V2EX"
-    },
-    "4afb17984f3d1833": {
-      "first_seen": "2026-06-22T05:29:33.920761",
-      "last_pushed": "2026-06-22T05:29:33.920761",
-      "push_count": 1,
-      "last_score": 4,
-      "title": "“万 1 免 5”股票 ETF 大笑脸低佣开户，这周继续抽迈从无线键盘鼠标~~",
-      "source": "V2EX"
-    },
-    "05a116444c4d3c43": {
-      "first_seen": "2026-06-22T05:29:33.920758",
-      "last_pushed": "2026-06-22T05:29:33.920758",
-      "push_count": 1,
-      "last_score": 4,
-      "title": "坐了朋友的电车，感觉我的小油车已是上时代产物",
-      "source": "V2EX"
-    },
-    "daedb6563c9e0324": {
-      "first_seen": "2026-06-22T05:29:33.920755",
-      "last_pushed": "2026-06-22T05:29:33.920755",
-      "push_count": 1,
-      "last_score": 4,
-      "title": "突然想离婚了",
-      "source": "V2EX"
-    },
-    "78c3025beb9aad8f": {
-      "first_seen": "2026-06-22T05:29:33.920752",
-      "last_pushed": "2026-06-22T05:29:33.920752",
-      "push_count": 1,
-      "last_score": 5,
-      "title": "派早报：英特尔将为苹果代工芯片",
-      "source": "少数派"
-    },
-    "9d51be015053b8c0": {
-      "first_seen": "2026-06-22T05:29:33.920748",
-      "last_pushed": "2026-06-22T05:29:33.920748",
-      "push_count": 1,
-      "last_score": 5,
-      "title": "恩施龙船调，游土随川流",
-      "source": "少数派"
-    },
-    "9cfbc0f92a48ae8c": {
-      "first_seen": "2026-06-22T05:29:33.920738",
-      "last_pushed": "2026-06-22T05:29:33.920738",
-      "push_count": 1,
-      "last_score": 6,
-      "title": "端午后开工，给 V 送福利， XProxy.Ai 中转站， 回帖送 15 刀，不开订阅，按量计费，没",
-      "source": "V2EX"
-    },
-    "c139c7a90cb42338": {
-      "first_seen": "2026-06-21T05:17:30.295010",
-      "last_pushed": "2026-06-21T05:17:30.295010",
-      "push_count": 1,
-      "last_score": 4,
-      "title": "米家空调的型号也太多了，我似乎分不清国补完 1500 左右，哪个 1.5P 比较合适了",
-      "source": "V2EX"
-    },
-    "29e28388b4c521f1": {
-      "first_seen": "2026-06-21T05:17:30.295008",
-      "last_pushed": "2026-06-21T05:17:30.295008",
-      "push_count": 1,
-      "last_score": 4,
-      "title": "FaceTime 不同人使用反馈",
-      "source": "V2EX"
-    },
-    "d7608adaf321ad41": {
-      "first_seen": "2026-06-21T05:17:30.295005",
-      "last_pushed": "2026-06-21T05:17:30.295005",
-      "push_count": 1,
-      "last_score": 4,
-      "title": "针对同一问题， Claude 和 Gemini 的实践对比。",
-      "source": "V2EX"
     }
   },
   "consecutive_empty": 0,
-  "last_update": "2026-11-29T07:21:49.317984"
+  "last_update": "2026-11-30T08:14:03.157413"
 }
