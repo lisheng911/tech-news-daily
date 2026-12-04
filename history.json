@@ -1,5 +1,109 @@
 {
   "records": {
+    "156762fda6e95a1f": {
+      "first_seen": "2026-12-04T01:02:42.840285",
+      "last_pushed": "2026-12-04T01:02:42.840285",
+      "push_count": 1,
+      "last_score": 5,
+      "title": "又一年 App Store Awards 年度应用揭晓，我们和获奖开发者聊了聊",
+      "source": "少数派"
+    },
+    "61f48b2fbfc46db9": {
+      "first_seen": "2026-12-04T01:02:42.840283",
+      "last_pushed": "2026-12-04T01:02:42.840283",
+      "push_count": 1,
+      "last_score": 4,
+      "title": "去年末借给表哥 1 万，说的是周转一个月后还，结果隔一段时间还 1，2 千，还了一年，结果到年末最后",
+      "source": "V2EX"
+    },
+    "901bee45cd7def09": {
+      "first_seen": "2026-12-04T01:02:42.840282",
+      "last_pushed": "2026-12-04T01:02:42.840282",
+      "push_count": 1,
+      "last_score": 4,
+      "title": "uu 远程平替有了吗，会自动打洞的那种？",
+      "source": "V2EX"
+    },
+    "3c839462da5c599f": {
+      "first_seen": "2026-12-04T01:02:42.840280",
+      "last_pushed": "2026-12-04T01:02:42.840280",
+      "push_count": 1,
+      "last_score": 4,
+      "title": "菊花一紧！千万别随便退登你的谷歌老号！",
+      "source": "V2EX"
+    },
+    "97047062975d88a6": {
+      "first_seen": "2026-12-04T01:02:42.840278",
+      "last_pushed": "2026-12-04T01:02:42.840278",
+      "push_count": 1,
+      "last_score": 4,
+      "title": "给孩子买的衣服，可能是狗穿过的...",
+      "source": "V2EX"
+    },
+    "6a6c830e5b6394bb": {
+      "first_seen": "2026-12-04T01:02:42.840275",
+      "last_pushed": "2026-12-04T01:02:42.840275",
+      "push_count": 1,
+      "last_score": 4,
+      "title": "现在失业人数这么多，有没有想法大家失业的组建个团队，去碰瓷点中大型项目吗？",
+      "source": "V2EX"
+    },
+    "201c2d7986162620": {
+      "first_seen": "2026-12-04T01:02:42.840273",
+      "last_pushed": "2026-12-04T01:02:42.840273",
+      "push_count": 1,
+      "last_score": 4,
+      "title": "还有未来吗？",
+      "source": "V2EX"
+    },
+    "34bd22c783c82894": {
+      "first_seen": "2026-12-04T01:02:42.840271",
+      "last_pushed": "2026-12-04T01:02:42.840271",
+      "push_count": 1,
+      "last_score": 4,
+      "title": "公务员原来不能编程接私活啊",
+      "source": "V2EX"
+    },
+    "aa650bc0615ef50c": {
+      "first_seen": "2026-12-04T01:02:42.840269",
+      "last_pushed": "2026-12-04T01:02:42.840269",
+      "push_count": 1,
+      "last_score": 4,
+      "title": "是否要离婚",
+      "source": "V2EX"
+    },
+    "b3f2e0ba410d263e": {
+      "first_seen": "2026-12-04T01:02:42.840268",
+      "last_pushed": "2026-12-04T01:02:42.840268",
+      "push_count": 1,
+      "last_score": 4,
+      "title": "派早报：PICO 发布旗舰 MR 头显 Space Pro、富士推出 X-T6 相机等",
+      "source": "少数派"
+    },
+    "f2e458119d262096": {
+      "first_seen": "2026-12-04T01:02:42.840266",
+      "last_pushed": "2026-12-04T01:02:42.840266",
+      "push_count": 1,
+      "last_score": 5,
+      "title": "Oura Ring 5 体验：一枚替代不了手表的戒指",
+      "source": "少数派"
+    },
+    "281e04b39d72f46f": {
+      "first_seen": "2026-12-04T01:02:42.840263",
+      "last_pushed": "2026-12-04T01:02:42.840263",
+      "push_count": 1,
+      "last_score": 5,
+      "title": "新玩意 257｜少数派的编辑们最近买了啥？",
+      "source": "少数派"
+    },
+    "06324b804ed5b2a3": {
+      "first_seen": "2026-12-04T01:02:42.840255",
+      "last_pushed": "2026-12-04T01:02:42.840255",
+      "push_count": 1,
+      "last_score": 6,
+      "title": "🎉 新站正式上线｜[阿姆斯特 AI] 今日注册可领体验金",
+      "source": "V2EX"
+    },
     "18f4b846ff2bc7c6": {
       "first_seen": "2026-12-02T21:36:38.320932",
       "last_pushed": "2026-12-02T21:36:38.320932",
@@ -15895,112 +15999,8 @@
       "last_score": 5,
       "title": "林檎越东瀛：苹果的日本之旅",
       "source": "少数派"
-    },
-    "56a6dc818f078613": {
-      "first_seen": "2026-06-26T04:38:20.866529",
-      "last_pushed": "2026-06-26T04:38:20.866529",
-      "push_count": 1,
-      "last_score": 6,
-      "title": "我现在用 AI 干活太快 领导有些震惊 怎么办 你们是怎么装的",
-      "source": "V2EX"
-    },
-    "f0c49617abff33c3": {
-      "first_seen": "2026-06-25T04:32:40.799766",
-      "last_pushed": "2026-06-25T04:32:40.799766",
-      "push_count": 1,
-      "last_score": 4,
-      "title": "生平第一次拿住翻倍的股票",
-      "source": "V2EX"
-    },
-    "44fd039405e5dabc": {
-      "first_seen": "2026-06-25T04:32:40.799764",
-      "last_pushed": "2026-06-25T04:32:40.799764",
-      "push_count": 1,
-      "last_score": 4,
-      "title": "最近婚姻相关的帖子有感, 或者说求助",
-      "source": "V2EX"
-    },
-    "d0c6400808d4fbcf": {
-      "first_seen": "2026-06-25T04:32:40.799761",
-      "last_pushed": "2026-06-25T04:32:40.799761",
-      "push_count": 1,
-      "last_score": 4,
-      "title": "全额社保公司强制让员工承担所有变相降薪如何应对？",
-      "source": "V2EX"
-    },
-    "3c8c42d9f13014b6": {
-      "first_seen": "2026-06-25T04:32:40.799758",
-      "last_pushed": "2026-06-25T04:32:40.799758",
-      "push_count": 1,
-      "last_score": 4,
-      "title": "公司搞 token 调用排名了，使用率低的影响绩效考核。",
-      "source": "V2EX"
-    },
-    "58486b577a42f7f6": {
-      "first_seen": "2026-06-25T04:32:40.799755",
-      "last_pushed": "2026-06-25T04:32:40.799755",
-      "push_count": 1,
-      "last_score": 4,
-      "title": "啥时候能买小米的股票",
-      "source": "V2EX"
-    },
-    "e6f43080b824bc32": {
-      "first_seen": "2026-06-25T04:32:40.799751",
-      "last_pushed": "2026-06-25T04:32:40.799751",
-      "push_count": 1,
-      "last_score": 4,
-      "title": "广州科目三挂了四次了，求助",
-      "source": "V2EX"
-    },
-    "712759fa974dcd99": {
-      "first_seen": "2026-06-25T04:32:40.799747",
-      "last_pushed": "2026-06-25T04:32:40.799747",
-      "push_count": 1,
-      "last_score": 4,
-      "title": "新搞了个中转,送$30 额度 codex pro 额度,速来蹬",
-      "source": "V2EX"
-    },
-    "d326d6215250a708": {
-      "first_seen": "2026-06-25T04:32:40.799744",
-      "last_pushed": "2026-06-25T04:32:40.799744",
-      "push_count": 1,
-      "last_score": 4,
-      "title": "[超稳定] 一个真正一目了然的自建 Codex 中转站",
-      "source": "V2EX"
-    },
-    "ea9a4d3cc040b42e": {
-      "first_seen": "2026-06-25T04:32:40.799741",
-      "last_pushed": "2026-06-25T04:32:40.799741",
-      "push_count": 1,
-      "last_score": 5,
-      "title": "从观众到志愿者：加入 TEDxShenzhen 需要做些什么？",
-      "source": "少数派"
-    },
-    "67c6fa86094f4350": {
-      "first_seen": "2026-06-25T04:32:40.799738",
-      "last_pushed": "2026-06-25T04:32:40.799738",
-      "push_count": 1,
-      "last_score": 5,
-      "title": "派早报：豆包推出专业版、GTA VI 开启预售等",
-      "source": "少数派"
-    },
-    "6ec9ac0068fb9c20": {
-      "first_seen": "2026-06-25T04:32:40.799734",
-      "last_pushed": "2026-06-25T04:32:40.799734",
-      "push_count": 1,
-      "last_score": 5,
-      "title": "风暖鸟声碎，日高花影重：我的昆明与腾冲行记",
-      "source": "少数派"
-    },
-    "0d1023a64d90f997": {
-      "first_seen": "2026-06-25T04:32:40.799731",
-      "last_pushed": "2026-06-25T04:32:40.799731",
-      "push_count": 1,
-      "last_score": 6,
-      "title": "[内测回馈] Brivionix（Codex Pro 池）— GPT-5.5 / 5.4 / 5.3",
-      "source": "V2EX"
     }
   },
   "consecutive_empty": 0,
-  "last_update": "2026-12-02T21:36:38.321647"
+  "last_update": "2026-12-04T01:02:42.840902"
 }
