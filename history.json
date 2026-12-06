@@ -1,5 +1,101 @@
 {
   "records": {
+    "30914b3db4fab188": {
+      "first_seen": "2026-12-06T07:27:21.525211",
+      "last_pushed": "2026-12-06T07:27:21.525211",
+      "push_count": 1,
+      "last_score": 6,
+      "title": "做了一个免拆机、免采集棒把旧 5K iMac 变身 Mac 外接显示器的工具 BoltDisplay",
+      "source": "V2EX"
+    },
+    "5fa76c62848e5100": {
+      "first_seen": "2026-12-06T07:27:21.525209",
+      "last_pushed": "2026-12-06T07:27:21.525209",
+      "push_count": 1,
+      "last_score": 4,
+      "title": "没想到我这个对苹果软件无感的人，居然买了两台二手的苹果电脑",
+      "source": "V2EX"
+    },
+    "75afd1e2fe0ea2fb": {
+      "first_seen": "2026-12-06T07:27:21.525207",
+      "last_pushed": "2026-12-06T07:27:21.525207",
+      "push_count": 1,
+      "last_score": 4,
+      "title": "Antigravity 周活突破 500 万，全员重置额度",
+      "source": "V2EX"
+    },
+    "2922366405ee0452": {
+      "first_seen": "2026-12-06T07:27:21.525205",
+      "last_pushed": "2026-12-06T07:27:21.525205",
+      "push_count": 1,
+      "last_score": 4,
+      "title": "翻译插件到了重新选择的时候",
+      "source": "V2EX"
+    },
+    "9df02ae0c6073a09": {
+      "first_seen": "2026-12-06T07:27:21.525200",
+      "last_pushed": "2026-12-06T07:27:21.525200",
+      "push_count": 1,
+      "last_score": 4,
+      "title": "claude pro 被封过程记录，帮排坑",
+      "source": "V2EX"
+    },
+    "3cb38ba9ac65c934": {
+      "first_seen": "2026-12-06T07:27:21.525196",
+      "last_pushed": "2026-12-06T07:27:21.525196",
+      "push_count": 1,
+      "last_score": 4,
+      "title": "程序员的你，会教自己的孩子编程吗",
+      "source": "V2EX"
+    },
+    "c6748cf942fd5c8c": {
+      "first_seen": "2026-12-06T07:27:21.525193",
+      "last_pushed": "2026-12-06T07:27:21.525193",
+      "push_count": 1,
+      "last_score": 4,
+      "title": "NAS 这玩意怎么感觉是和现在互联网发展趋势背道而行的东西？",
+      "source": "V2EX"
+    },
+    "11175a21e1354057": {
+      "first_seen": "2026-12-06T07:27:21.525190",
+      "last_pushed": "2026-12-06T07:27:21.525190",
+      "push_count": 1,
+      "last_score": 4,
+      "title": "[聊感情] 和另一半关于周末出不出门带来的矛盾",
+      "source": "V2EX"
+    },
+    "b451aab9b097a573": {
+      "first_seen": "2026-12-06T07:27:21.525187",
+      "last_pushed": "2026-12-06T07:27:21.525187",
+      "push_count": 1,
+      "last_score": 4,
+      "title": "我有个朋友感觉对男的有感觉怎么办",
+      "source": "V2EX"
+    },
+    "8ddcf97f2959e560": {
+      "first_seen": "2026-12-06T07:27:21.525183",
+      "last_pushed": "2026-12-06T07:27:21.525183",
+      "push_count": 1,
+      "last_score": 4,
+      "title": "本周看什么 | 最近值得一看的 9 部作品",
+      "source": "少数派"
+    },
+    "00000816ec416b17": {
+      "first_seen": "2026-12-06T07:27:21.525175",
+      "last_pushed": "2026-12-06T07:27:21.525175",
+      "push_count": 1,
+      "last_score": 5,
+      "title": "浏览器扩展合集：实用而有趣的浏览器扩展，我们又为你找到了这 7 款",
+      "source": "少数派"
+    },
+    "7a780f9ad120c933": {
+      "first_seen": "2026-12-06T07:27:21.525163",
+      "last_pushed": "2026-12-06T07:27:21.525163",
+      "push_count": 1,
+      "last_score": 5,
+      "title": "具透 Plus：向后量子密码学的提前迁移；Android 生态推进侧载应用身份验证",
+      "source": "少数派"
+    },
     "2082dea6ccbbcb7b": {
       "first_seen": "2026-12-05T07:40:44.694831",
       "last_pushed": "2026-12-05T07:40:44.694831",
@@ -15903,104 +15999,8 @@
       "last_score": 5,
       "title": "俄西双城游记：莫斯科时代折叠，圣彼得堡文化巡礼",
       "source": "少数派"
-    },
-    "e1c2079a680c94f9": {
-      "first_seen": "2026-06-28T04:48:31.007790",
-      "last_pushed": "2026-06-28T04:48:31.007790",
-      "push_count": 1,
-      "last_score": 6,
-      "title": "同事现在学舞蹈 准备用 AI 换脸和换声音在视频社交平台直播～ 这方案可行么？",
-      "source": "V2EX"
-    },
-    "4e600a9d988d9587": {
-      "first_seen": "2026-06-27T04:15:05.113405",
-      "last_pushed": "2026-06-27T04:15:05.113405",
-      "push_count": 1,
-      "last_score": 4,
-      "title": "codex 竟然没重置？",
-      "source": "V2EX"
-    },
-    "04f7361cb969c0ad": {
-      "first_seen": "2026-06-27T04:15:05.113402",
-      "last_pushed": "2026-06-27T04:15:05.113402",
-      "push_count": 1,
-      "last_score": 4,
-      "title": "有在草原长大的朋友吗？ 在国内哪里能看到类似的风景呢（图见正文）。",
-      "source": "V2EX"
-    },
-    "fa2fc71cb7003875": {
-      "first_seen": "2026-06-27T04:15:05.113399",
-      "last_pushed": "2026-06-27T04:15:05.113399",
-      "push_count": 1,
-      "last_score": 4,
-      "title": "Anthropic 指控阿里巴巴对 Claude 进行了大规模蒸馏攻击",
-      "source": "V2EX"
-    },
-    "241cfd49d26b3be3": {
-      "first_seen": "2026-06-27T04:15:05.113396",
-      "last_pushed": "2026-06-27T04:15:05.113396",
-      "push_count": 1,
-      "last_score": 4,
-      "title": "买房：纠结品质，还是地段",
-      "source": "V2EX"
-    },
-    "6302a8325ea9b0e7": {
-      "first_seen": "2026-06-27T04:15:05.113392",
-      "last_pushed": "2026-06-27T04:15:05.113392",
-      "push_count": 1,
-      "last_score": 4,
-      "title": "科学上网的疑问",
-      "source": "V2EX"
-    },
-    "9d91256ef29de274": {
-      "first_seen": "2026-06-27T04:15:05.113389",
-      "last_pushed": "2026-06-27T04:15:05.113389",
-      "push_count": 1,
-      "last_score": 4,
-      "title": "准备订婚了，因为她妈妈以后要不要长期同住这件事，我第一次有点想退了",
-      "source": "V2EX"
-    },
-    "333db4caaadf81b7": {
-      "first_seen": "2026-06-27T04:15:05.113386",
-      "last_pushed": "2026-06-27T04:15:05.113386",
-      "push_count": 1,
-      "last_score": 4,
-      "title": "新玩意 245｜少数派的编辑们最近买了啥？",
-      "source": "少数派"
-    },
-    "36c4cd5e579cec02": {
-      "first_seen": "2026-06-27T04:15:05.113383",
-      "last_pushed": "2026-06-27T04:15:05.113383",
-      "push_count": 1,
-      "last_score": 5,
-      "title": "空调续命之外的清凉：这是我们的夏日降温「新」方案",
-      "source": "少数派"
-    },
-    "4e195ee22c74ea29": {
-      "first_seen": "2026-06-27T04:15:05.113380",
-      "last_pushed": "2026-06-27T04:15:05.113380",
-      "push_count": 1,
-      "last_score": 5,
-      "title": "探索快捷指令的上限：用网页视图创建丰富界面与交互",
-      "source": "少数派"
-    },
-    "51859298995c6efd": {
-      "first_seen": "2026-06-27T04:15:05.113377",
-      "last_pushed": "2026-06-27T04:15:05.113377",
-      "push_count": 1,
-      "last_score": 6,
-      "title": "gpt 写前端页面很丑怎么办？",
-      "source": "V2EX"
-    },
-    "781f4f1976674925": {
-      "first_seen": "2026-06-27T04:15:05.113366",
-      "last_pushed": "2026-06-27T04:15:05.113366",
-      "push_count": 1,
-      "last_score": 6,
-      "title": "该如何致敬这轮操蛋的 AI 革命？",
-      "source": "V2EX"
     }
   },
   "consecutive_empty": 0,
-  "last_update": "2026-12-05T07:40:44.695207"
+  "last_update": "2026-12-06T07:27:21.525820"
 }
