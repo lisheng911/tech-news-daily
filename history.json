@@ -1,5 +1,117 @@
 {
   "records": {
+    "b3f8e46eebd292ac": {
+      "first_seen": "2026-12-07T08:02:17.749109",
+      "last_pushed": "2026-12-07T08:02:17.749109",
+      "push_count": 1,
+      "last_score": 4,
+      "title": "做了个夜间监听磨牙的 app 给老婆，发现她整晚磨牙",
+      "source": "V2EX"
+    },
+    "842db2a7644134db": {
+      "first_seen": "2026-12-07T08:02:17.749108",
+      "last_pushed": "2026-12-07T08:02:17.749108",
+      "push_count": 1,
+      "last_score": 4,
+      "title": "怎么看 Soul 这个软件",
+      "source": "V2EX"
+    },
+    "b23e6c21f0655fd3": {
+      "first_seen": "2026-12-07T08:02:17.749106",
+      "last_pushed": "2026-12-07T08:02:17.749106",
+      "push_count": 1,
+      "last_score": 4,
+      "title": "最开始只是为了和老婆一起玩《雪人兄弟》",
+      "source": "V2EX"
+    },
+    "cf12dd431c7b0093": {
+      "first_seen": "2026-12-07T08:02:17.749105",
+      "last_pushed": "2026-12-07T08:02:17.749105",
+      "push_count": 1,
+      "last_score": 4,
+      "title": "agent 开发到底在做什么",
+      "source": "V2EX"
+    },
+    "a4c18b3fa3dbc914": {
+      "first_seen": "2026-12-07T08:02:17.749103",
+      "last_pushed": "2026-12-07T08:02:17.749103",
+      "push_count": 1,
+      "last_score": 4,
+      "title": "大家目前旅游国内最满意的 TOP 城市是哪里？",
+      "source": "V2EX"
+    },
+    "26a6cbcd608dfaee": {
+      "first_seen": "2026-12-07T08:02:17.749102",
+      "last_pushed": "2026-12-07T08:02:17.749102",
+      "push_count": 1,
+      "last_score": 4,
+      "title": "震荡行情开个银河免 5 定投纳指或者 ETF 吧，股票也有免 5，抽键盘迈从 Ace 68 V2",
+      "source": "V2EX"
+    },
+    "eca07e172c43b2b3": {
+      "first_seen": "2026-12-07T08:02:17.749100",
+      "last_pushed": "2026-12-07T08:02:17.749100",
+      "push_count": 1,
+      "last_score": 4,
+      "title": "公司要降薪 2k，怎么办",
+      "source": "V2EX"
+    },
+    "e7c48cc875dc3746": {
+      "first_seen": "2026-12-07T08:02:17.749097",
+      "last_pushed": "2026-12-07T08:02:17.749097",
+      "push_count": 1,
+      "last_score": 4,
+      "title": "[离婚] 第一次有了想法",
+      "source": "V2EX"
+    },
+    "a1e7773f74b4467c": {
+      "first_seen": "2026-12-07T08:02:17.749096",
+      "last_pushed": "2026-12-07T08:02:17.749096",
+      "push_count": 1,
+      "last_score": 5,
+      "title": "[HyperAPI 中转站]这周继续送福利，评论留 ID，领取$15 体验额度",
+      "source": "V2EX"
+    },
+    "8f20ea043453d693": {
+      "first_seen": "2026-12-07T08:02:17.749095",
+      "last_pushed": "2026-12-07T08:02:17.749095",
+      "push_count": 1,
+      "last_score": 5,
+      "title": "为啥不用客户端，而是用 CLI",
+      "source": "V2EX"
+    },
+    "0ffeff8b6eb0a470": {
+      "first_seen": "2026-12-07T08:02:17.749093",
+      "last_pushed": "2026-12-07T08:02:17.749093",
+      "push_count": 1,
+      "last_score": 5,
+      "title": "派早报：特斯拉 FSD 在中国落地",
+      "source": "少数派"
+    },
+    "4386d92469410c95": {
+      "first_seen": "2026-12-07T08:02:17.749091",
+      "last_pushed": "2026-12-07T08:02:17.749091",
+      "push_count": 1,
+      "last_score": 5,
+      "title": "LaunchOS：原生的启动台，给念旧的你",
+      "source": "少数派"
+    },
+    "0ae81bde7011943f": {
+      "first_seen": "2026-12-07T08:02:17.749089",
+      "last_pushed": "2026-12-07T08:02:17.749089",
+      "push_count": 1,
+      "last_score": 5,
+      "title": "工作多年后，还有必要再读一个硕士吗？",
+      "source": "少数派"
+    },
+    "bef479c89ac82c28": {
+      "first_seen": "2026-12-07T08:02:17.749080",
+      "last_pushed": "2026-12-07T08:02:17.749080",
+      "push_count": 1,
+      "last_score": 6,
+      "title": "OhMyShot：开源 CleanShot X 替代，一站式搞定常见需求",
+      "source": "少数派"
+    },
     "30914b3db4fab188": {
       "first_seen": "2026-12-06T07:27:21.525211",
       "last_pushed": "2026-12-06T07:27:21.525211",
@@ -15887,120 +15999,8 @@
       "last_score": 5,
       "title": "[HappyCode] 稳定高性价比 API 中转站， V 站拉新送福利**总计$200 **连送 ",
       "source": "V2EX"
-    },
-    "775bc570e01f05e8": {
-      "first_seen": "2026-06-29T04:58:15.393868",
-      "last_pushed": "2026-06-29T04:58:15.393868",
-      "push_count": 1,
-      "last_score": 5,
-      "title": "[国产 API] GLM-5.2 满血 +纯血 DeepSeek V4，支持思维链、Cursor，全",
-      "source": "V2EX"
-    },
-    "52aa03a9d6d8f75b": {
-      "first_seen": "2026-06-29T04:58:15.393865",
-      "last_pushed": "2026-06-29T04:58:15.393865",
-      "push_count": 1,
-      "last_score": 5,
-      "title": "兜兜转转四款笔记软件，我终于为思考找到了安身之所",
-      "source": "少数派"
-    },
-    "dd02792f510c1406": {
-      "first_seen": "2026-06-29T04:58:15.393862",
-      "last_pushed": "2026-06-29T04:58:15.393862",
-      "push_count": 1,
-      "last_score": 5,
-      "title": "派早报：微软改口称 8GB 足够运行 Windows 11",
-      "source": "少数派"
-    },
-    "7ef930c6e5f07bf0": {
-      "first_seen": "2026-06-29T04:58:15.393859",
-      "last_pushed": "2026-06-29T04:58:15.393859",
-      "push_count": 1,
-      "last_score": 5,
-      "title": "让音乐「更好听」的代价：可视化谈频响、动态与不可逆损失",
-      "source": "少数派"
-    },
-    "b04c3b415e500317": {
-      "first_seen": "2026-06-29T04:58:15.393856",
-      "last_pushed": "2026-06-29T04:58:15.393856",
-      "push_count": 1,
-      "last_score": 6,
-      "title": "GPT 今天早上又重置了，可惜昨天没蹬完",
-      "source": "V2EX"
-    },
-    "9ebee2a4786ef7a5": {
-      "first_seen": "2026-06-29T04:58:15.393847",
-      "last_pushed": "2026-06-29T04:58:15.393847",
-      "push_count": 1,
-      "last_score": 6,
-      "title": "[0629 内测] Brivionix（Codex Pro 池）— GPT-5.5 / 5.4 / ",
-      "source": "V2EX"
-    },
-    "79fc0b4370aa24f5": {
-      "first_seen": "2026-06-28T04:48:31.007819",
-      "last_pushed": "2026-06-28T04:48:31.007819",
-      "push_count": 1,
-      "last_score": 4,
-      "title": "尼日利亚礼品卡被干掉后老哥们都是怎么订阅的？",
-      "source": "V2EX"
-    },
-    "ac4bc009ca145529": {
-      "first_seen": "2026-06-28T04:48:31.007815",
-      "last_pushed": "2026-06-28T04:48:31.007815",
-      "push_count": 1,
-      "last_score": 4,
-      "title": "在家远程办公太容易分神了",
-      "source": "V2EX"
-    },
-    "05de2a04279739b1": {
-      "first_seen": "2026-06-28T04:48:31.007811",
-      "last_pushed": "2026-06-28T04:48:31.007811",
-      "push_count": 1,
-      "last_score": 4,
-      "title": "终端工作区：从 WindTerm 到 NyaTerm",
-      "source": "V2EX"
-    },
-    "33a9f834dcf1ed19": {
-      "first_seen": "2026-06-28T04:48:31.007808",
-      "last_pushed": "2026-06-28T04:48:31.007808",
-      "push_count": 1,
-      "last_score": 4,
-      "title": "高考 300 多分，想留上海读公办大专，求懂行的前辈指点志愿！",
-      "source": "V2EX"
-    },
-    "bbc98f1a12408a0e": {
-      "first_seen": "2026-06-28T04:48:31.007806",
-      "last_pushed": "2026-06-28T04:48:31.007806",
-      "push_count": 1,
-      "last_score": 4,
-      "title": "第一次去丈母娘家，带什么去啊",
-      "source": "V2EX"
-    },
-    "b953ed14525e21f3": {
-      "first_seen": "2026-06-28T04:48:31.007803",
-      "last_pushed": "2026-06-28T04:48:31.007803",
-      "push_count": 1,
-      "last_score": 4,
-      "title": "6 年前的洗面奶用完了，现在男的都用啥",
-      "source": "V2EX"
-    },
-    "bbbc7b500974d83e": {
-      "first_seen": "2026-06-28T04:48:31.007800",
-      "last_pushed": "2026-06-28T04:48:31.007800",
-      "push_count": 1,
-      "last_score": 4,
-      "title": "31 岁，在离婚前夜，我终于承认自己从未真正活过",
-      "source": "V2EX"
-    },
-    "2febe587e5b5ad79": {
-      "first_seen": "2026-06-28T04:48:31.007796",
-      "last_pushed": "2026-06-28T04:48:31.007796",
-      "push_count": 1,
-      "last_score": 5,
-      "title": "俄西双城游记：莫斯科时代折叠，圣彼得堡文化巡礼",
-      "source": "少数派"
     }
   },
   "consecutive_empty": 0,
-  "last_update": "2026-12-06T07:27:21.525820"
+  "last_update": "2026-12-07T08:02:17.749558"
 }
