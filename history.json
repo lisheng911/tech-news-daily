@@ -1,5 +1,117 @@
 {
   "records": {
+    "d5684d65c608736a": {
+      "first_seen": "2026-12-09T11:14:31.731430",
+      "last_pushed": "2026-12-09T11:14:31.731430",
+      "push_count": 1,
+      "last_score": 5,
+      "title": "大公司怎么用 Mac？聊聊我们在 Apple at Work 看到的新玩法",
+      "source": "少数派"
+    },
+    "c3550ae095b64dba": {
+      "first_seen": "2026-12-09T11:14:31.731427",
+      "last_pushed": "2026-12-09T11:14:31.731427",
+      "push_count": 1,
+      "last_score": 4,
+      "title": "在 apple 官网美区礼品卡已经无法购买，付款时用招商 visa 卡提示验证失败，是我自己这样吗，",
+      "source": "V2EX"
+    },
+    "354a2069333f0db9": {
+      "first_seen": "2026-12-09T11:14:31.731426",
+      "last_pushed": "2026-12-09T11:14:31.731426",
+      "push_count": 1,
+      "last_score": 4,
+      "title": "据说 iPhone duo 已经开始减产了",
+      "source": "V2EX"
+    },
+    "f0da8028fb4f58e1": {
+      "first_seen": "2026-12-09T11:14:31.731424",
+      "last_pushed": "2026-12-09T11:14:31.731424",
+      "push_count": 1,
+      "last_score": 4,
+      "title": "上线了一款休闲解压的微信小游戏《爆踩蟑螂》,来试试吧!",
+      "source": "V2EX"
+    },
+    "30d9d0ff4a7c119f": {
+      "first_seen": "2026-12-09T11:14:31.731422",
+      "last_pushed": "2026-12-09T11:14:31.731422",
+      "push_count": 1,
+      "last_score": 4,
+      "title": "UnderSky 中转站开业：主打 Gemini 4 Neon，回帖送 ¥10 赠金，送完为止",
+      "source": "V2EX"
+    },
+    "1af68ada9a746493": {
+      "first_seen": "2026-12-09T11:14:31.731420",
+      "last_pushed": "2026-12-09T11:14:31.731420",
+      "push_count": 1,
+      "last_score": 4,
+      "title": "昨晚开始 Antigravity 已经写不动 复杂的代码了。你们也是这样吗？",
+      "source": "V2EX"
+    },
+    "c2101c2012bd3415": {
+      "first_seen": "2026-12-09T11:14:31.731417",
+      "last_pushed": "2026-12-09T11:14:31.731417",
+      "push_count": 1,
+      "last_score": 4,
+      "title": "还是遇到罗技 G304 的微动坏掉的问题了，修还是换？",
+      "source": "V2EX"
+    },
+    "5e8b4fa0665474d7": {
+      "first_seen": "2026-12-09T11:14:31.731414",
+      "last_pushed": "2026-12-09T11:14:31.731414",
+      "push_count": 1,
+      "last_score": 4,
+      "title": "要去香港工作了",
+      "source": "V2EX"
+    },
+    "5e458c20736b4ee3": {
+      "first_seen": "2026-12-09T11:14:31.731411",
+      "last_pushed": "2026-12-09T11:14:31.731411",
+      "push_count": 1,
+      "last_score": 4,
+      "title": "32 岁，作为男人第一次收到女生送花，感觉很奇妙。",
+      "source": "V2EX"
+    },
+    "c41199faefab0542": {
+      "first_seen": "2026-12-09T11:14:31.731409",
+      "last_pushed": "2026-12-09T11:14:31.731409",
+      "push_count": 1,
+      "last_score": 4,
+      "title": "大厂迎来大破解时代",
+      "source": "V2EX"
+    },
+    "41c679c06a67287b": {
+      "first_seen": "2026-12-09T11:14:31.731407",
+      "last_pushed": "2026-12-09T11:14:31.731407",
+      "push_count": 1,
+      "last_score": 4,
+      "title": "2026 年我买到的 36 件好东西分享",
+      "source": "V2EX"
+    },
+    "78a4872efeca45bd": {
+      "first_seen": "2026-12-09T11:14:31.731405",
+      "last_pushed": "2026-12-09T11:14:31.731405",
+      "push_count": 1,
+      "last_score": 5,
+      "title": "城市漫步指南｜四探霓虹：东京、箱根、金泽和名古屋",
+      "source": "少数派"
+    },
+    "6b3a315660e71374": {
+      "first_seen": "2026-12-09T11:14:31.731402",
+      "last_pushed": "2026-12-09T11:14:31.731402",
+      "push_count": 1,
+      "last_score": 5,
+      "title": "当一套操作系统走上大众晚会，看鸿蒙一亿数字背后的人与事",
+      "source": "少数派"
+    },
+    "7fac513a9c815bcb": {
+      "first_seen": "2026-12-09T11:14:31.731394",
+      "last_pushed": "2026-12-09T11:14:31.731394",
+      "push_count": 1,
+      "last_score": 7,
+      "title": "派早报：Google 发布 Nano Banana 3、Nothing 发布 AI 记录耳机 Ear",
+      "source": "少数派"
+    },
     "fa5a7da5e66d9816": {
       "first_seen": "2026-12-08T10:53:59.353205",
       "last_pushed": "2026-12-08T10:53:59.353205",
@@ -15887,120 +15999,8 @@
       "last_score": 4,
       "title": "Claude 被封了，但我还是像个舔狗一样的想找回 Ta",
       "source": "V2EX"
-    },
-    "3407b624587a42f3": {
-      "first_seen": "2026-07-01T04:52:46.112580",
-      "last_pushed": "2026-07-01T04:52:46.112580",
-      "push_count": 1,
-      "last_score": 4,
-      "title": "农村人太苦辣 🥵",
-      "source": "V2EX"
-    },
-    "a97966297f8c6c61": {
-      "first_seen": "2026-07-01T04:52:46.112577",
-      "last_pushed": "2026-07-01T04:52:46.112577",
-      "push_count": 1,
-      "last_score": 5,
-      "title": "「弯道超车」赛车入门指北：从周五到周日，F1 车队在忙什么？",
-      "source": "少数派"
-    },
-    "8b8a479ce85c1286": {
-      "first_seen": "2026-07-01T04:52:46.112574",
-      "last_pushed": "2026-07-01T04:52:46.112574",
-      "push_count": 1,
-      "last_score": 5,
-      "title": "社区速递 147 | 派友的五月好物盘点、测评乱象热议和安伯尼克复古掌机",
-      "source": "少数派"
-    },
-    "0a596ac0adafdc9d": {
-      "first_seen": "2026-07-01T04:52:46.112571",
-      "last_pushed": "2026-07-01T04:52:46.112571",
-      "push_count": 1,
-      "last_score": 5,
-      "title": "年度报告不够看？微信读书 Skill 上手体验",
-      "source": "少数派"
-    },
-    "3343b6a0e607f454": {
-      "first_seen": "2026-07-01T04:52:46.112568",
-      "last_pushed": "2026-07-01T04:52:46.112568",
-      "push_count": 1,
-      "last_score": 6,
-      "title": "這一年來跟著 AI 發展的心得",
-      "source": "V2EX"
-    },
-    "5e9380b18441097a": {
-      "first_seen": "2026-07-01T04:52:46.112558",
-      "last_pushed": "2026-07-01T04:52:46.112558",
-      "push_count": 1,
-      "last_score": 6,
-      "title": "派早报：Google 推出 Eclipsa Video 视频标准等",
-      "source": "少数派"
-    },
-    "dd78efa4ab5c38d8": {
-      "first_seen": "2026-06-30T04:32:52.889854",
-      "last_pushed": "2026-06-30T04:32:52.889854",
-      "push_count": 1,
-      "last_score": 5,
-      "title": "派评 | 近期值得关注的 App",
-      "source": "少数派"
-    },
-    "db201440b805787c": {
-      "first_seen": "2026-06-30T04:32:52.889851",
-      "last_pushed": "2026-06-30T04:32:52.889851",
-      "push_count": 1,
-      "last_score": 6,
-      "title": "兄弟们， deepseek 配合哪个编程工具最好用，有亲身体验的来说说",
-      "source": "V2EX"
-    },
-    "9c3386f08174f435": {
-      "first_seen": "2026-06-30T04:32:52.889849",
-      "last_pushed": "2026-06-30T04:32:52.889849",
-      "push_count": 1,
-      "last_score": 4,
-      "title": "大家会不会补充一些维生素，如果会的话一般补充哪些勒？是智商税么？",
-      "source": "V2EX"
-    },
-    "f9746ab812942f45": {
-      "first_seen": "2026-06-30T04:32:52.889846",
-      "last_pushed": "2026-06-30T04:32:52.889846",
-      "push_count": 1,
-      "last_score": 4,
-      "title": "合并部门后，公司把一位 10 年+的测试裁了，客服部门的同事说唯一懂她们的测试被裁了",
-      "source": "V2EX"
-    },
-    "03609a52d8f769dd": {
-      "first_seen": "2026-06-30T04:32:52.889843",
-      "last_pushed": "2026-06-30T04:32:52.889843",
-      "push_count": 1,
-      "last_score": 4,
-      "title": "广东农村堂弟不爱读书，中专/技校已经极限了，求建议：未来还有哪些相对靠谱的出路？",
-      "source": "V2EX"
-    },
-    "af273b10b200f9a3": {
-      "first_seen": "2026-06-30T04:32:52.889841",
-      "last_pushed": "2026-06-30T04:32:52.889841",
-      "push_count": 1,
-      "last_score": 4,
-      "title": "好奇大家用的牙膏是什么牌子的？",
-      "source": "V2EX"
-    },
-    "bd88083d2cc8f231": {
-      "first_seen": "2026-06-30T04:32:52.889838",
-      "last_pushed": "2026-06-30T04:32:52.889838",
-      "push_count": 1,
-      "last_score": 4,
-      "title": "“万一免五”股票基金大笑脸低佣开户，抽鼠标迈从 A7 V3 PRO+；键盘迈从 Ace 68 V2。",
-      "source": "V2EX"
-    },
-    "55cff8a8caa2ea85": {
-      "first_seen": "2026-06-30T04:32:52.889833",
-      "last_pushed": "2026-06-30T04:32:52.889833",
-      "push_count": 1,
-      "last_score": 4,
-      "title": "32 岁才开始玩 塞尔达:王国之泪，神作名不虚传啊",
-      "source": "V2EX"
     }
   },
   "consecutive_empty": 0,
-  "last_update": "2026-12-08T10:53:59.353711"
+  "last_update": "2026-12-09T11:14:31.732013"
 }
