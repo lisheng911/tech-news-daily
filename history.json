@@ -1,5 +1,109 @@
 {
   "records": {
+    "01f93f8fab356008": {
+      "first_seen": "2026-12-10T14:25:22.064216",
+      "last_pushed": "2026-12-10T14:25:22.064216",
+      "push_count": 1,
+      "last_score": 4,
+      "title": "为啥我在 V2EX 逛了这么久, 没有人向我主动推荐 WD-40 ?",
+      "source": "V2EX"
+    },
+    "79212ef7ae9f5486": {
+      "first_seen": "2026-12-10T14:25:22.064214",
+      "last_pushed": "2026-12-10T14:25:22.064214",
+      "push_count": 1,
+      "last_score": 4,
+      "title": "最近卸载了 codex 里 superpowers",
+      "source": "V2EX"
+    },
+    "577240f2ee7c30f8": {
+      "first_seen": "2026-12-10T14:25:22.064212",
+      "last_pushed": "2026-12-10T14:25:22.064212",
+      "push_count": 1,
+      "last_score": 4,
+      "title": "兄弟，你屁股还好吗",
+      "source": "V2EX"
+    },
+    "e1b6a4c7ee4339aa": {
+      "first_seen": "2026-12-10T14:25:22.064211",
+      "last_pushed": "2026-12-10T14:25:22.064211",
+      "push_count": 1,
+      "last_score": 4,
+      "title": "小怪癖收集，我先来",
+      "source": "V2EX"
+    },
+    "66b62e577e59d340": {
+      "first_seen": "2026-12-10T14:25:22.064209",
+      "last_pushed": "2026-12-10T14:25:22.064209",
+      "push_count": 1,
+      "last_score": 4,
+      "title": "北京高性价比、干净早餐（练薄肌）",
+      "source": "V2EX"
+    },
+    "7138802e3e191673": {
+      "first_seen": "2026-12-10T14:25:22.064206",
+      "last_pushed": "2026-12-10T14:25:22.064206",
+      "push_count": 1,
+      "last_score": 4,
+      "title": "真是离了大谱了，我司要求 Redis 挂了的情况下应用必须正常运行",
+      "source": "V2EX"
+    },
+    "3d810a51e21fd999": {
+      "first_seen": "2026-12-10T14:25:22.064203",
+      "last_pushed": "2026-12-10T14:25:22.064203",
+      "push_count": 1,
+      "last_score": 4,
+      "title": "115 网盘， 18 年 VIP/800 元/无空间，值不值得上车，有没有跑路风险？",
+      "source": "V2EX"
+    },
+    "b5911fd118b419d0": {
+      "first_seen": "2026-12-10T14:25:22.064201",
+      "last_pushed": "2026-12-10T14:25:22.064201",
+      "push_count": 1,
+      "last_score": 4,
+      "title": "你们公司有这样的人吗",
+      "source": "V2EX"
+    },
+    "89c3c2cd217cdf6b": {
+      "first_seen": "2026-12-10T14:25:22.064199",
+      "last_pushed": "2026-12-10T14:25:22.064199",
+      "push_count": 1,
+      "last_score": 5,
+      "title": "冬天也不用裹成球，这是你需要了解的冬季穿衣指南",
+      "source": "少数派"
+    },
+    "bc6b6ec074ae5097": {
+      "first_seen": "2026-12-10T14:25:22.064197",
+      "last_pushed": "2026-12-10T14:25:22.064197",
+      "push_count": 1,
+      "last_score": 5,
+      "title": "一日一技｜借 ESP8266 实现 NAS 远程开机",
+      "source": "少数派"
+    },
+    "0e78c1700ca0ecf1": {
+      "first_seen": "2026-12-10T14:25:22.064195",
+      "last_pushed": "2026-12-10T14:25:22.064195",
+      "push_count": 1,
+      "last_score": 6,
+      "title": "我开始讨厌 AI",
+      "source": "V2EX"
+    },
+    "0e15527e331de0d8": {
+      "first_seen": "2026-12-10T14:25:22.064193",
+      "last_pushed": "2026-12-10T14:25:22.064193",
+      "push_count": 1,
+      "last_score": 6,
+      "title": "115 周年庆福利，免费领取几十 T 空间，我领了 60T",
+      "source": "V2EX"
+    },
+    "aacea5d745bc8d7b": {
+      "first_seen": "2026-12-10T14:25:22.064186",
+      "last_pushed": "2026-12-10T14:25:22.064186",
+      "push_count": 1,
+      "last_score": 7,
+      "title": "派早报：OpenAI 推出 Dots 专属邮箱、Meta 发布新模型等",
+      "source": "少数派"
+    },
     "d5684d65c608736a": {
       "first_seen": "2026-12-09T11:14:31.731430",
       "last_pushed": "2026-12-09T11:14:31.731430",
@@ -15895,112 +15999,8 @@
       "last_score": 4,
       "title": "630 过去了，今天是下半年了，统计一个各位大佬公司的裁员比例？",
       "source": "V2EX"
-    },
-    "4e18bb8d4b9d98d4": {
-      "first_seen": "2026-07-02T04:20:06.912249",
-      "last_pushed": "2026-07-02T04:20:06.912249",
-      "push_count": 1,
-      "last_score": 4,
-      "title": "你左手按 b 键还是右手",
-      "source": "V2EX"
-    },
-    "f9b5b862d4f88b44": {
-      "first_seen": "2026-07-02T04:20:06.912245",
-      "last_pushed": "2026-07-02T04:20:06.912245",
-      "push_count": 1,
-      "last_score": 4,
-      "title": "[送激活码] 🎉 Wins 3.4 发布！把 Mac 刘海变成悬浮分屏岛，抽奖送激活码～",
-      "source": "V2EX"
-    },
-    "b39520a484fde3d9": {
-      "first_seen": "2026-07-02T04:20:06.912241",
-      "last_pushed": "2026-07-02T04:20:06.912241",
-      "push_count": 1,
-      "last_score": 4,
-      "title": "[抽 3 个永久授权] Termark：一个按自己习惯做出来的 SSH 客户端",
-      "source": "V2EX"
-    },
-    "434247f37b74b313": {
-      "first_seen": "2026-07-02T04:20:06.912238",
-      "last_pushed": "2026-07-02T04:20:06.912238",
-      "push_count": 1,
-      "last_score": 4,
-      "title": "结婚 12 年准备离婚了",
-      "source": "V2EX"
-    },
-    "2de948bbe5ec1be8": {
-      "first_seen": "2026-07-02T04:20:06.912234",
-      "last_pushed": "2026-07-02T04:20:06.912234",
-      "push_count": 1,
-      "last_score": 5,
-      "title": "声擎×少数派｜「角落新声」征文活动",
-      "source": "少数派"
-    },
-    "efc4c58c1bb2cacb": {
-      "first_seen": "2026-07-02T04:20:06.912223",
-      "last_pushed": "2026-07-02T04:20:06.912223",
-      "push_count": 1,
-      "last_score": 6,
-      "title": "XDM，你们每个月使用 AI 的成本是多少",
-      "source": "V2EX"
-    },
-    "2e652548081dbfb5": {
-      "first_seen": "2026-07-01T04:52:46.112601",
-      "last_pushed": "2026-07-01T04:52:46.112601",
-      "push_count": 1,
-      "last_score": 4,
-      "title": "🙏 那些 1000M 速率的 5G 网络是如何测出来的？",
-      "source": "V2EX"
-    },
-    "da6ebed2c5387781": {
-      "first_seen": "2026-07-01T04:52:46.112598",
-      "last_pushed": "2026-07-01T04:52:46.112598",
-      "push_count": 1,
-      "last_score": 4,
-      "title": "大家周围 30+的 crud 程序员被裁后，都去哪了",
-      "source": "V2EX"
-    },
-    "f1f06d3da3d4e739": {
-      "first_seen": "2026-07-01T04:52:46.112595",
-      "last_pushed": "2026-07-01T04:52:46.112595",
-      "push_count": 1,
-      "last_score": 4,
-      "title": "[bytecat]v 友赛博领鸡蛋 claude，新用户留言送 10 刀，十楼抽奖还送 10，中奖率",
-      "source": "V2EX"
-    },
-    "515cd01309076001": {
-      "first_seen": "2026-07-01T04:52:46.112593",
-      "last_pushed": "2026-07-01T04:52:46.112593",
-      "push_count": 1,
-      "last_score": 4,
-      "title": "梯子怎么都挂了？",
-      "source": "V2EX"
-    },
-    "cb83f68809eb90a1": {
-      "first_seen": "2026-07-01T04:52:46.112590",
-      "last_pushed": "2026-07-01T04:52:46.112590",
-      "push_count": 1,
-      "last_score": 4,
-      "title": "有大学生想获得实战编码经验的不? 我们公司带你练手 (杭州)",
-      "source": "V2EX"
-    },
-    "dfd05b1fc7e0c45e": {
-      "first_seen": "2026-07-01T04:52:46.112586",
-      "last_pushed": "2026-07-01T04:52:46.112586",
-      "push_count": 1,
-      "last_score": 4,
-      "title": "还没有被 A\\ 封号的小伙伴是啥配置啊",
-      "source": "V2EX"
-    },
-    "1bb1c53b5813a824": {
-      "first_seen": "2026-07-01T04:52:46.112582",
-      "last_pushed": "2026-07-01T04:52:46.112582",
-      "push_count": 1,
-      "last_score": 4,
-      "title": "Claude 被封了，但我还是像个舔狗一样的想找回 Ta",
-      "source": "V2EX"
     }
   },
   "consecutive_empty": 0,
-  "last_update": "2026-12-09T11:14:31.732013"
+  "last_update": "2026-12-10T14:25:22.064772"
 }
