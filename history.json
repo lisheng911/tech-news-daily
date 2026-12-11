@@ -1,5 +1,93 @@
 {
   "records": {
+    "12c780bd8c28b84d": {
+      "first_seen": "2026-12-11T14:59:39.298575",
+      "last_pushed": "2026-12-11T14:59:39.298575",
+      "push_count": 1,
+      "last_score": 4,
+      "title": "做一个 18 禁网站的核心挑战是什么？",
+      "source": "V2EX"
+    },
+    "40e22fbbbde3fdb7": {
+      "first_seen": "2026-12-11T14:59:39.298572",
+      "last_pushed": "2026-12-11T14:59:39.298572",
+      "push_count": 1,
+      "last_score": 4,
+      "title": "不降薪找不到工作了吗？",
+      "source": "V2EX"
+    },
+    "99d13891d184214c": {
+      "first_seen": "2026-12-11T14:59:39.298570",
+      "last_pushed": "2026-12-11T14:59:39.298570",
+      "push_count": 1,
+      "last_score": 4,
+      "title": "求助, 发现家里人在赌博该怎么办",
+      "source": "V2EX"
+    },
+    "6d2ec62d277edd93": {
+      "first_seen": "2026-12-11T14:59:39.298566",
+      "last_pushed": "2026-12-11T14:59:39.298566",
+      "push_count": 1,
+      "last_score": 4,
+      "title": "请教一下海归入职地方国企的问题",
+      "source": "V2EX"
+    },
+    "1932d7661ae8a330": {
+      "first_seen": "2026-12-11T14:59:39.298563",
+      "last_pushed": "2026-12-11T14:59:39.298563",
+      "push_count": 1,
+      "last_score": 4,
+      "title": "刚在 x 上看到一个话题 你用的第一个代码编辑器是什么？",
+      "source": "V2EX"
+    },
+    "e6412fa2a6d4381d": {
+      "first_seen": "2026-12-11T14:59:39.298560",
+      "last_pushed": "2026-12-11T14:59:39.298560",
+      "push_count": 1,
+      "last_score": 4,
+      "title": "上了 10 年班才发现 windows 可以快速复制绝对路径",
+      "source": "V2EX"
+    },
+    "0fbcdb6429d72743": {
+      "first_seen": "2026-12-11T14:59:39.298557",
+      "last_pushed": "2026-12-11T14:59:39.298557",
+      "push_count": 1,
+      "last_score": 4,
+      "title": "求助，老公被裁后在家炒股一年",
+      "source": "V2EX"
+    },
+    "4d0d0ff91e2f436b": {
+      "first_seen": "2026-12-11T14:59:39.298554",
+      "last_pushed": "2026-12-11T14:59:39.298554",
+      "push_count": 1,
+      "last_score": 5,
+      "title": "派早报：小米推出多款新品等",
+      "source": "少数派"
+    },
+    "1215856a0765c817": {
+      "first_seen": "2026-12-11T14:59:39.298551",
+      "last_pushed": "2026-12-11T14:59:39.298551",
+      "push_count": 1,
+      "last_score": 5,
+      "title": "Things 没有 Windows 客户端怎么办？这是我的跨生态解决方案",
+      "source": "少数派"
+    },
+    "73e462231f97e14c": {
+      "first_seen": "2026-12-11T14:59:39.298547",
+      "last_pushed": "2026-12-11T14:59:39.298547",
+      "push_count": 1,
+      "last_score": 6,
+      "title": "Orca 很好，但它太重了，我做了轻量开源的原生 App「Cove」，无 WebView 套壳，支持",
+      "source": "V2EX"
+    },
+    "8dd85c2d8b735189": {
+      "first_seen": "2026-12-11T14:59:39.298538",
+      "last_pushed": "2026-12-11T14:59:39.298538",
+      "push_count": 1,
+      "last_score": 7,
+      "title": "AI 时代，孩子还需要培养阅读能力吗？",
+      "source": "少数派"
+    },
     "01f93f8fab356008": {
       "first_seen": "2026-12-10T14:25:22.064216",
       "last_pushed": "2026-12-10T14:25:22.064216",
@@ -15911,96 +15999,8 @@
       "last_score": 4,
       "title": "[7 月] 一个真正一目了然的自建 Codex 中转站",
       "source": "V2EX"
-    },
-    "e568786b92860882": {
-      "first_seen": "2026-07-03T04:06:26.017393",
-      "last_pushed": "2026-07-03T04:06:26.017393",
-      "push_count": 1,
-      "last_score": 5,
-      "title": "家用游戏机的新选择，Steam Machine 玩起来怎么样？",
-      "source": "少数派"
-    },
-    "943d9c81db515b46": {
-      "first_seen": "2026-07-03T04:06:26.017390",
-      "last_pushed": "2026-07-03T04:06:26.017390",
-      "push_count": 1,
-      "last_score": 5,
-      "title": "共创试读 | 给童年一份礼物：从是什么到为什么，找到合适的掌机",
-      "source": "少数派"
-    },
-    "e0f426aa163a952c": {
-      "first_seen": "2026-07-03T04:06:26.017386",
-      "last_pushed": "2026-07-03T04:06:26.017386",
-      "push_count": 1,
-      "last_score": 5,
-      "title": "派早报：大疆发布 DJI Mic Mini 2S 迷你无线麦克风等",
-      "source": "少数派"
-    },
-    "55425879ceac67e0": {
-      "first_seen": "2026-07-03T04:06:26.017383",
-      "last_pushed": "2026-07-03T04:06:26.017383",
-      "push_count": 1,
-      "last_score": 5,
-      "title": "这四个工作习惯，或许也能帮你找到掌控感",
-      "source": "少数派"
-    },
-    "db04908265f0d6c6": {
-      "first_seen": "2026-07-03T04:06:26.017379",
-      "last_pushed": "2026-07-03T04:06:26.017379",
-      "push_count": 1,
-      "last_score": 6,
-      "title": "请警惕账号 w1573007 发布的开源项目 Termo",
-      "source": "V2EX"
-    },
-    "09dbc5fc5f5a91cd": {
-      "first_seen": "2026-07-03T04:06:26.017362",
-      "last_pushed": "2026-07-03T04:06:26.017362",
-      "push_count": 1,
-      "last_score": 6,
-      "title": "讨论： AI 写的代码要不要看，不看代码的程序员会被淘汰吗？",
-      "source": "V2EX"
-    },
-    "50bfd79174f22c25": {
-      "first_seen": "2026-07-02T04:20:06.912267",
-      "last_pushed": "2026-07-02T04:20:06.912267",
-      "push_count": 1,
-      "last_score": 5,
-      "title": "[送码] 白描 App 的 9 周年：推出鸿蒙版，白描 PDF 共创首发",
-      "source": "少数派"
-    },
-    "eeef4e6f8fd94254": {
-      "first_seen": "2026-07-02T04:20:06.912264",
-      "last_pushed": "2026-07-02T04:20:06.912264",
-      "push_count": 1,
-      "last_score": 5,
-      "title": "派早报：WhatsApp 开放用户名预留、PS 将取消实体光盘等",
-      "source": "少数派"
-    },
-    "c4f5bb721b09987c": {
-      "first_seen": "2026-07-02T04:20:06.912260",
-      "last_pushed": "2026-07-02T04:20:06.912260",
-      "push_count": 1,
-      "last_score": 4,
-      "title": "感觉女友很爱去看演唱会，不想让她去怎么办",
-      "source": "V2EX"
-    },
-    "cb4eacb609813ecf": {
-      "first_seen": "2026-07-02T04:20:06.912256",
-      "last_pushed": "2026-07-02T04:20:06.912256",
-      "push_count": 1,
-      "last_score": 4,
-      "title": "大家避雷京东吧 买到二手退货和残次品组装的后封机 客服竟然帮腔说叫资源机",
-      "source": "V2EX"
-    },
-    "2eba978100d7d284": {
-      "first_seen": "2026-07-02T04:20:06.912252",
-      "last_pushed": "2026-07-02T04:20:06.912252",
-      "push_count": 1,
-      "last_score": 4,
-      "title": "630 过去了，今天是下半年了，统计一个各位大佬公司的裁员比例？",
-      "source": "V2EX"
     }
   },
   "consecutive_empty": 0,
-  "last_update": "2026-12-10T14:25:22.064772"
+  "last_update": "2026-12-11T14:59:39.299256"
 }
