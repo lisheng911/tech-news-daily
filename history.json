@@ -1,5 +1,117 @@
 {
   "records": {
+    "5730cd3e0479e754": {
+      "first_seen": "2026-12-15T19:30:02.796869",
+      "last_pushed": "2026-12-15T19:30:02.796869",
+      "push_count": 1,
+      "last_score": 5,
+      "title": "国行 Apple 智能正式发布：这些功能已经准备好",
+      "source": "少数派"
+    },
+    "00aaa66b75ad87d0": {
+      "first_seen": "2026-12-15T19:30:02.796867",
+      "last_pushed": "2026-12-15T19:30:02.796867",
+      "push_count": 1,
+      "last_score": 5,
+      "title": "具透 | 国行 Apple 智能、iPhone Duo 面部解锁…… iOS 27.3 值得关注的新",
+      "source": "少数派"
+    },
+    "7de53b48cacf0b6e": {
+      "first_seen": "2026-12-15T19:30:02.796865",
+      "last_pushed": "2026-12-15T19:30:02.796865",
+      "push_count": 1,
+      "last_score": 4,
+      "title": "感觉人生没什么新鲜的事物",
+      "source": "V2EX"
+    },
+    "ef4bc95424f848e9": {
+      "first_seen": "2026-12-15T19:30:02.796863",
+      "last_pushed": "2026-12-15T19:30:02.796863",
+      "push_count": 1,
+      "last_score": 4,
+      "title": "老铁们，早上骑自行车被开门杀了",
+      "source": "V2EX"
+    },
+    "2e4cf86f76bcdb8b": {
+      "first_seen": "2026-12-15T19:30:02.796860",
+      "last_pushed": "2026-12-15T19:30:02.796860",
+      "push_count": 1,
+      "last_score": 4,
+      "title": "临近年末突然被约谈了，被卡在试用期最后一个月，求助，要找律师么？",
+      "source": "V2EX"
+    },
+    "b41f6baee243bceb": {
+      "first_seen": "2026-12-15T19:30:02.796858",
+      "last_pushed": "2026-12-15T19:30:02.796858",
+      "push_count": 1,
+      "last_score": 4,
+      "title": "上架 deepseek-v4.1-flash-1214，送 ¥10 测试，全天闲时价",
+      "source": "V2EX"
+    },
+    "6c1e248655d81c12": {
+      "first_seen": "2026-12-15T19:30:02.796856",
+      "last_pushed": "2026-12-15T19:30:02.796856",
+      "push_count": 1,
+      "last_score": 4,
+      "title": "我在杭州吃过的 32 家最好吃的店",
+      "source": "V2EX"
+    },
+    "9247d401460991b5": {
+      "first_seen": "2026-12-15T19:30:02.796852",
+      "last_pushed": "2026-12-15T19:30:02.796852",
+      "push_count": 1,
+      "last_score": 4,
+      "title": "银河定投纳指和买红利低波 ETF 的神，抽鼠标迈从 A7 V3 Pro",
+      "source": "V2EX"
+    },
+    "cd2475d58a5c3e71": {
+      "first_seen": "2026-12-15T19:30:02.796850",
+      "last_pushed": "2026-12-15T19:30:02.796850",
+      "push_count": 1,
+      "last_score": 4,
+      "title": "家主要购买烘干机，钱不多但是很让人生气啊",
+      "source": "V2EX"
+    },
+    "580f5800c75127c8": {
+      "first_seen": "2026-12-15T19:30:02.796848",
+      "last_pushed": "2026-12-15T19:30:02.796848",
+      "push_count": 1,
+      "last_score": 5,
+      "title": "派早报：vivo 发布 vivo S70 系列新机等",
+      "source": "少数派"
+    },
+    "ee15e5d0d27b0e7c": {
+      "first_seen": "2026-12-15T19:30:02.796845",
+      "last_pushed": "2026-12-15T19:30:02.796845",
+      "push_count": 1,
+      "last_score": 5,
+      "title": "这个跨年夜，来贵阳和科技一起过节",
+      "source": "少数派"
+    },
+    "a1875ccee9e26878": {
+      "first_seen": "2026-12-15T19:30:02.796843",
+      "last_pushed": "2026-12-15T19:30:02.796843",
+      "push_count": 1,
+      "last_score": 5,
+      "title": "社区速递 170｜雅西卡旁轴相机、米奇胶卷抱枕毯与入冬宅家好物",
+      "source": "少数派"
+    },
+    "3c17423a7cd7b082": {
+      "first_seen": "2026-12-15T19:30:02.796840",
+      "last_pushed": "2026-12-15T19:30:02.796840",
+      "push_count": 1,
+      "last_score": 6,
+      "title": "AI 时代已经没有人关注软件质量了吗？",
+      "source": "V2EX"
+    },
+    "ee93f2ff40b5e8e5": {
+      "first_seen": "2026-12-15T19:30:02.796830",
+      "last_pushed": "2026-12-15T19:30:02.796830",
+      "push_count": 1,
+      "last_score": 6,
+      "title": "AI 时代，人人都觉得自己行了感想",
+      "source": "V2EX"
+    },
     "728ca78a40f307fd": {
       "first_seen": "2026-12-14T13:58:25.138833",
       "last_pushed": "2026-12-14T13:58:25.138833",
@@ -15887,120 +15999,8 @@
       "last_score": 5,
       "title": "派早报：Xbox 启动史上最大的业务重组计划等",
       "source": "少数派"
-    },
-    "5c93fe6b06254fd0": {
-      "first_seen": "2026-07-07T04:15:18.112206",
-      "last_pushed": "2026-07-07T04:15:18.112206",
-      "push_count": 1,
-      "last_score": 5,
-      "title": "新手日记的「为什么」与「写什么」",
-      "source": "少数派"
-    },
-    "0f77c7f1bf930053": {
-      "first_seen": "2026-07-07T04:15:18.112203",
-      "last_pushed": "2026-07-07T04:15:18.112203",
-      "push_count": 1,
-      "last_score": 6,
-      "title": "「免费 40 刀额度」GPT 纯 PRO 号 自制中转站 无任何开源项目缝合 支持企业对接",
-      "source": "V2EX"
-    },
-    "79083d24c6982818": {
-      "first_seen": "2026-07-07T04:15:18.112199",
-      "last_pushed": "2026-07-07T04:15:18.112199",
-      "push_count": 1,
-      "last_score": 6,
-      "title": "继续推广我的 gpt 中转站，注册就送 28.8$余额，已稳定运行俩月了",
-      "source": "V2EX"
-    },
-    "acff107d7b3f8453": {
-      "first_seen": "2026-07-07T04:15:18.112173",
-      "last_pushed": "2026-07-07T04:15:18.112173",
-      "push_count": 1,
-      "last_score": 7,
-      "title": "iPhone Air 当主力机用了三个多月后，我为什么还是换不掉它",
-      "source": "少数派"
-    },
-    "a1fafbbaabdc2caf": {
-      "first_seen": "2026-07-06T04:37:36.704025",
-      "last_pushed": "2026-07-06T04:37:36.704025",
-      "push_count": 1,
-      "last_score": 7,
-      "title": "[新用户送 10 刀] 超低价 Codex API，最低每刀不到 0.05R，纯血 gpt plus",
-      "source": "V2EX"
-    },
-    "0f203ad2c1a5ebe7": {
-      "first_seen": "2026-07-06T04:37:36.704022",
-      "last_pushed": "2026-07-06T04:37:36.704022",
-      "push_count": 1,
-      "last_score": 4,
-      "title": "[从零到一] 一个小尝试，在小红书赚到 3000 元，实战分享",
-      "source": "V2EX"
-    },
-    "7d3e17c7b3e8c893": {
-      "first_seen": "2026-07-06T04:37:36.704019",
-      "last_pushed": "2026-07-06T04:37:36.704019",
-      "push_count": 1,
-      "last_score": 4,
-      "title": "Claude 被封了也不要去用 codex",
-      "source": "V2EX"
-    },
-    "5270c6ab52b1dfc8": {
-      "first_seen": "2026-07-06T04:37:36.704017",
-      "last_pushed": "2026-07-06T04:37:36.704017",
-      "push_count": 1,
-      "last_score": 4,
-      "title": "一线城市合租快窒息了，各位佬是不是也需要独立空间？",
-      "source": "V2EX"
-    },
-    "e74602e39faa8be8": {
-      "first_seen": "2026-07-06T04:37:36.704014",
-      "last_pushed": "2026-07-06T04:37:36.704014",
-      "push_count": 1,
-      "last_score": 4,
-      "title": "招聘遇到工作经历完全造假的 211",
-      "source": "V2EX"
-    },
-    "0f222cab03e023fa": {
-      "first_seen": "2026-07-06T04:37:36.704010",
-      "last_pushed": "2026-07-06T04:37:36.704010",
-      "push_count": 1,
-      "last_score": 4,
-      "title": "问界 m6 现金优惠能有多少？",
-      "source": "V2EX"
-    },
-    "063a803851304779": {
-      "first_seen": "2026-07-06T04:37:36.704006",
-      "last_pushed": "2026-07-06T04:37:36.704006",
-      "push_count": 1,
-      "last_score": 4,
-      "title": "我自己也经常看演唱会呀，为什么 v 友对女生看演唱会那么大的仇意？",
-      "source": "V2EX"
-    },
-    "996f8069770c2003": {
-      "first_seen": "2026-07-06T04:37:36.704003",
-      "last_pushed": "2026-07-06T04:37:36.704003",
-      "push_count": 1,
-      "last_score": 4,
-      "title": "“万 1 免 5”股票 ETF 大笑脸低佣开户，抽键盘迈从 Ace 68 V2；鼠标迈从 A7 V3",
-      "source": "V2EX"
-    },
-    "7d415a3993874c21": {
-      "first_seen": "2026-07-06T04:37:36.704000",
-      "last_pushed": "2026-07-06T04:37:36.704000",
-      "push_count": 1,
-      "last_score": 4,
-      "title": "车祸中窥探中国医院的专科细分。",
-      "source": "V2EX"
-    },
-    "64ca513c588ffd99": {
-      "first_seen": "2026-07-06T04:37:36.703997",
-      "last_pushed": "2026-07-06T04:37:36.703997",
-      "push_count": 1,
-      "last_score": 4,
-      "title": "琥珀香氛新品来了，盖楼送新品🎁",
-      "source": "V2EX"
     }
   },
   "consecutive_empty": 0,
-  "last_update": "2026-12-14T13:58:25.139560"
+  "last_update": "2026-12-15T19:30:02.797372"
 }
