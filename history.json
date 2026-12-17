@@ -1,5 +1,85 @@
 {
   "records": {
+    "18370613dda9e40c": {
+      "first_seen": "2026-12-17T05:47:46.460581",
+      "last_pushed": "2026-12-17T05:47:46.460581",
+      "push_count": 1,
+      "last_score": 5,
+      "title": "日记 App 的文艺复兴：一本有触感、可以翻动的数字手账",
+      "source": "少数派"
+    },
+    "3e04848b7c073dab": {
+      "first_seen": "2026-12-17T05:47:46.460579",
+      "last_pushed": "2026-12-17T05:47:46.460579",
+      "push_count": 1,
+      "last_score": 4,
+      "title": "Bandizip 有替代品么？",
+      "source": "V2EX"
+    },
+    "bf9748309ca3eb4c": {
+      "first_seen": "2026-12-17T05:47:46.460577",
+      "last_pushed": "2026-12-17T05:47:46.460577",
+      "push_count": 1,
+      "last_score": 4,
+      "title": "分享一下大家使用的牙刷吧",
+      "source": "V2EX"
+    },
+    "4563ab1a1fb26d6d": {
+      "first_seen": "2026-12-17T05:47:46.460575",
+      "last_pushed": "2026-12-17T05:47:46.460575",
+      "push_count": 1,
+      "last_score": 4,
+      "title": "复联五可能是最差的一部复联",
+      "source": "V2EX"
+    },
+    "150107b5027576ca": {
+      "first_seen": "2026-12-17T05:47:46.460573",
+      "last_pushed": "2026-12-17T05:47:46.460573",
+      "push_count": 1,
+      "last_score": 4,
+      "title": "我发现我自己看不起工人和外卖员，或者说害怕成为他们。",
+      "source": "V2EX"
+    },
+    "edf159438935ad86": {
+      "first_seen": "2026-12-17T05:47:46.460572",
+      "last_pushed": "2026-12-17T05:47:46.460572",
+      "push_count": 1,
+      "last_score": 4,
+      "title": "想知道以前古法编程大家在公司是怎么写代码的？",
+      "source": "V2EX"
+    },
+    "d653236f9349ffb3": {
+      "first_seen": "2026-12-17T05:47:46.460570",
+      "last_pushed": "2026-12-17T05:47:46.460570",
+      "push_count": 1,
+      "last_score": 5,
+      "title": "派早报：Google 发布决策模型 Gemini Decision 2 等",
+      "source": "少数派"
+    },
+    "d572a385cff72e80": {
+      "first_seen": "2026-12-17T05:47:46.460569",
+      "last_pushed": "2026-12-17T05:47:46.460569",
+      "push_count": 1,
+      "last_score": 5,
+      "title": "趁着年底，我们把几款复古周边做成了盲盒",
+      "source": "少数派"
+    },
+    "77e494c5bd3ca839": {
+      "first_seen": "2026-12-17T05:47:46.460567",
+      "last_pushed": "2026-12-17T05:47:46.460567",
+      "push_count": 1,
+      "last_score": 6,
+      "title": "国内想付费 ChatGPT 怎么如此困难",
+      "source": "V2EX"
+    },
+    "3ea13b3c9cdae4e8": {
+      "first_seen": "2026-12-17T05:47:46.460560",
+      "last_pushed": "2026-12-17T05:47:46.460560",
+      "push_count": 1,
+      "last_score": 6,
+      "title": "花了 199 刀开通 Google AI Ultra，五天后账号登不上了，连取消续费都成了问题",
+      "source": "V2EX"
+    },
     "e6cb795ffe74a3fb": {
       "first_seen": "2026-12-16T11:43:20.007728",
       "last_pushed": "2026-12-16T11:43:20.007728",
@@ -15919,88 +15999,8 @@
       "last_score": 7,
       "title": "派早报：GPT-5.6 即将开放使用、Nothing 发布 Phone (4b) 等",
       "source": "少数派"
-    },
-    "14b84d7d6f232230": {
-      "first_seen": "2026-07-08T03:42:31.478998",
-      "last_pushed": "2026-07-08T03:42:31.478998",
-      "push_count": 1,
-      "last_score": 4,
-      "title": "派评 | 近期值得关注的 App",
-      "source": "少数派"
-    },
-    "873c5d9fb536adf1": {
-      "first_seen": "2026-07-08T03:42:31.478996",
-      "last_pushed": "2026-07-08T03:42:31.478996",
-      "push_count": 1,
-      "last_score": 5,
-      "title": "家庭饮品 DIY 指南（二）：常用液体物料推荐",
-      "source": "少数派"
-    },
-    "9cb572f95fd060fb": {
-      "first_seen": "2026-07-08T03:42:31.478993",
-      "last_pushed": "2026-07-08T03:42:31.478993",
-      "push_count": 1,
-      "last_score": 4,
-      "title": "写代码 15 年，没项目不用去公司也不发工资",
-      "source": "V2EX"
-    },
-    "2bad541ad11041f0": {
-      "first_seen": "2026-07-08T03:42:31.478990",
-      "last_pushed": "2026-07-08T03:42:31.478990",
-      "push_count": 1,
-      "last_score": 4,
-      "title": "技术人员都不要去碰菠菜、多层次网络营销（传销/MLM）、未经合规许可的离岸数字货币交易所项目？",
-      "source": "V2EX"
-    },
-    "c0f07e41193f9107": {
-      "first_seen": "2026-07-08T03:42:31.478987",
-      "last_pushed": "2026-07-08T03:42:31.478987",
-      "push_count": 1,
-      "last_score": 4,
-      "title": "现在买二手车练手，明年卖了买新车合适吗",
-      "source": "V2EX"
-    },
-    "90c2b1e1a154278e": {
-      "first_seen": "2026-07-08T03:42:31.478985",
-      "last_pushed": "2026-07-08T03:42:31.478985",
-      "push_count": 1,
-      "last_score": 4,
-      "title": "兄弟们，又肛裂了。",
-      "source": "V2EX"
-    },
-    "114cd4f6440fc2ee": {
-      "first_seen": "2026-07-08T03:42:31.478982",
-      "last_pushed": "2026-07-08T03:42:31.478982",
-      "push_count": 1,
-      "last_score": 4,
-      "title": "面了个虚拟货币相关的菲律宾公司，转正后去东京可以去吗",
-      "source": "V2EX"
-    },
-    "1a03e037b1a05435": {
-      "first_seen": "2026-07-08T03:42:31.478978",
-      "last_pushed": "2026-07-08T03:42:31.478978",
-      "push_count": 1,
-      "last_score": 4,
-      "title": "银行科技欲离职求打醒",
-      "source": "V2EX"
-    },
-    "f096c53941fa597c": {
-      "first_seen": "2026-07-08T03:42:31.478974",
-      "last_pushed": "2026-07-08T03:42:31.478974",
-      "push_count": 1,
-      "last_score": 4,
-      "title": "为什么中央政府不管控国人使用外国大模型？",
-      "source": "V2EX"
-    },
-    "9ac271258e2d18f4": {
-      "first_seen": "2026-07-08T03:42:31.478972",
-      "last_pushed": "2026-07-08T03:42:31.478972",
-      "push_count": 1,
-      "last_score": 4,
-      "title": "华为天才少年吐槽 DeepSeek 面试不规范，程序员的你怎么看？",
-      "source": "V2EX"
     }
   },
   "consecutive_empty": 0,
-  "last_update": "2026-12-16T11:43:20.008175"
+  "last_update": "2026-12-17T05:47:46.461093"
 }
