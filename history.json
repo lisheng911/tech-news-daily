@@ -1,5 +1,109 @@
 {
   "records": {
+    "79ad01d783ed0e86": {
+      "first_seen": "2026-12-18T05:16:34.032553",
+      "last_pushed": "2026-12-18T05:16:34.032553",
+      "push_count": 1,
+      "last_score": 4,
+      "title": "早上跟同事讨论了手机上的云服务的问题. 大伙都开云服务了吗?",
+      "source": "V2EX"
+    },
+    "c7501b79067dfb83": {
+      "first_seen": "2026-12-18T05:16:34.032550",
+      "last_pushed": "2026-12-18T05:16:34.032550",
+      "push_count": 1,
+      "last_score": 4,
+      "title": "大家体验 skydive 了吗，这么逆天但是站里好像没人聊",
+      "source": "V2EX"
+    },
+    "693af2c162850e3a": {
+      "first_seen": "2026-12-18T05:16:34.032548",
+      "last_pushed": "2026-12-18T05:16:34.032548",
+      "push_count": 1,
+      "last_score": 4,
+      "title": "密码保存软件真的安全吗？",
+      "source": "V2EX"
+    },
+    "4f076c20159eda78": {
+      "first_seen": "2026-12-18T05:16:34.032545",
+      "last_pushed": "2026-12-18T05:16:34.032545",
+      "push_count": 1,
+      "last_score": 4,
+      "title": "我是大嘴，把你电脑中不需要的文件交给我！",
+      "source": "V2EX"
+    },
+    "9e35d36c84cc5a23": {
+      "first_seen": "2026-12-18T05:16:34.032542",
+      "last_pushed": "2026-12-18T05:16:34.032542",
+      "push_count": 1,
+      "last_score": 4,
+      "title": "用 Rust、GPUI 写了一个 B 站桌面客户端",
+      "source": "V2EX"
+    },
+    "c694a2cb02b1f3d8": {
+      "first_seen": "2026-12-18T05:16:34.032539",
+      "last_pushed": "2026-12-18T05:16:34.032539",
+      "push_count": 1,
+      "last_score": 4,
+      "title": "下个月提车了，几个问题请教下大家",
+      "source": "V2EX"
+    },
+    "a649834edaae6e95": {
+      "first_seen": "2026-12-18T05:16:34.032535",
+      "last_pushed": "2026-12-18T05:16:34.032535",
+      "push_count": 1,
+      "last_score": 4,
+      "title": "一觉醒来，全公司的账号全部被封.....",
+      "source": "V2EX"
+    },
+    "bb2787d21b6d56a1": {
+      "first_seen": "2026-12-18T05:16:34.032533",
+      "last_pushed": "2026-12-18T05:16:34.032533",
+      "push_count": 1,
+      "last_score": 4,
+      "title": "个人微信自动收款，终于跑通了！",
+      "source": "V2EX"
+    },
+    "f6d1680cdb386b59": {
+      "first_seen": "2026-12-18T05:16:34.032530",
+      "last_pushed": "2026-12-18T05:16:34.032530",
+      "push_count": 1,
+      "last_score": 5,
+      "title": "你的隐私你做主，所有人都应该知道的 iPhone 隐私保护技巧",
+      "source": "少数派"
+    },
+    "d870526ca6a73ce2": {
+      "first_seen": "2026-12-18T05:16:34.032527",
+      "last_pushed": "2026-12-18T05:16:34.032527",
+      "push_count": 1,
+      "last_score": 5,
+      "title": "派早报：富士 X-T6 相机正式开售、大疆发布 Osmo Mobile 9 手机云台等",
+      "source": "少数派"
+    },
+    "1143378bad3ee5ce": {
+      "first_seen": "2026-12-18T05:16:34.032523",
+      "last_pushed": "2026-12-18T05:16:34.032523",
+      "push_count": 1,
+      "last_score": 5,
+      "title": "11月音乐精选：听这6张专辑，开启新的缘分",
+      "source": "少数派"
+    },
+    "3bd3416fa4fb7dcf": {
+      "first_seen": "2026-12-18T05:16:34.032520",
+      "last_pushed": "2026-12-18T05:16:34.032520",
+      "push_count": 1,
+      "last_score": 6,
+      "title": "全民 AI 时代，为什么大厂反而裁员少了？",
+      "source": "V2EX"
+    },
+    "9abcf67e1cb427b7": {
+      "first_seen": "2026-12-18T05:16:34.032511",
+      "last_pushed": "2026-12-18T05:16:34.032511",
+      "push_count": 1,
+      "last_score": 7,
+      "title": "淘宝开店两年多，我开始用 AI 打理自己的生意",
+      "source": "少数派"
+    },
     "18370613dda9e40c": {
       "first_seen": "2026-12-17T05:47:46.460581",
       "last_pushed": "2026-12-17T05:47:46.460581",
@@ -15895,112 +15999,8 @@
       "last_score": 4,
       "title": "2026 年 07 月购买了 Quantumult X",
       "source": "V2EX"
-    },
-    "45d0f35504727f61": {
-      "first_seen": "2026-07-09T04:16:59.747124",
-      "last_pushed": "2026-07-09T04:16:59.747124",
-      "push_count": 1,
-      "last_score": 4,
-      "title": "能不能推举点办公室零食",
-      "source": "V2EX"
-    },
-    "fe5c283fba165191": {
-      "first_seen": "2026-07-09T04:16:59.747122",
-      "last_pushed": "2026-07-09T04:16:59.747122",
-      "push_count": 1,
-      "last_score": 4,
-      "title": "巴威台风上海影响有限，你们开始囤东西了吗？",
-      "source": "V2EX"
-    },
-    "c7028e56778a99fc": {
-      "first_seen": "2026-07-09T04:16:59.747119",
-      "last_pushed": "2026-07-09T04:16:59.747119",
-      "push_count": 1,
-      "last_score": 4,
-      "title": "明后天阿里就全面禁用 Claude 了，那他们用啥啊？",
-      "source": "V2EX"
-    },
-    "7520c0fdde135702": {
-      "first_seen": "2026-07-09T04:16:59.747117",
-      "last_pushed": "2026-07-09T04:16:59.747117",
-      "push_count": 1,
-      "last_score": 4,
-      "title": "现在你们一个月话费要多少？",
-      "source": "V2EX"
-    },
-    "60311c1702b7104f": {
-      "first_seen": "2026-07-09T04:16:59.747115",
-      "last_pushed": "2026-07-09T04:16:59.747115",
-      "push_count": 1,
-      "last_score": 4,
-      "title": "抖音上那些月不敷出的家庭记录视频是真的吗？",
-      "source": "V2EX"
-    },
-    "c66d0581214768c0": {
-      "first_seen": "2026-07-09T04:16:59.747111",
-      "last_pushed": "2026-07-09T04:16:59.747111",
-      "push_count": 1,
-      "last_score": 4,
-      "title": "好的桌面需要设备，更需要灯光：明基×少数派线下店体验空间升级",
-      "source": "少数派"
-    },
-    "d163258feb19f521": {
-      "first_seen": "2026-07-09T04:16:59.747107",
-      "last_pushed": "2026-07-09T04:16:59.747107",
-      "push_count": 1,
-      "last_score": 5,
-      "title": "我的出行好伙伴，用 iPhone 一站式解决旅途痛点",
-      "source": "少数派"
-    },
-    "ddae5043038208ef": {
-      "first_seen": "2026-07-09T04:16:59.747104",
-      "last_pushed": "2026-07-09T04:16:59.747104",
-      "push_count": 1,
-      "last_score": 5,
-      "title": "乌兰布统，草原观星",
-      "source": "少数派"
-    },
-    "7c2f31f1f5e7ee8c": {
-      "first_seen": "2026-07-09T04:16:59.747102",
-      "last_pushed": "2026-07-09T04:16:59.747102",
-      "push_count": 1,
-      "last_score": 5,
-      "title": "角落新声｜在陌生的城市里，寻找属于自己的角落",
-      "source": "少数派"
-    },
-    "e52edbde4b414f8e": {
-      "first_seen": "2026-07-09T04:16:59.747099",
-      "last_pushed": "2026-07-09T04:16:59.747099",
-      "push_count": 1,
-      "last_score": 6,
-      "title": "民办本科教职未签合同想跑路， 3 万 AI 应用开发培训值得报吗？",
-      "source": "V2EX"
-    },
-    "9d3ef9732ea68e94": {
-      "first_seen": "2026-07-09T04:16:59.747096",
-      "last_pushed": "2026-07-09T04:16:59.747096",
-      "push_count": 1,
-      "last_score": 6,
-      "title": "AI 时代，我这一个月之内，搞了 1w 左右了",
-      "source": "V2EX"
-    },
-    "32fcb539e909b323": {
-      "first_seen": "2026-07-09T04:16:59.747093",
-      "last_pushed": "2026-07-09T04:16:59.747093",
-      "push_count": 1,
-      "last_score": 6,
-      "title": "继续推广我的 gpt 中转站，注册就送 28.8$余额，已稳定运行俩月有余了",
-      "source": "V2EX"
-    },
-    "1c32fb2e352c831a": {
-      "first_seen": "2026-07-09T04:16:59.747066",
-      "last_pushed": "2026-07-09T04:16:59.747066",
-      "push_count": 1,
-      "last_score": 7,
-      "title": "派早报：GPT-5.6 即将开放使用、Nothing 发布 Phone (4b) 等",
-      "source": "少数派"
     }
   },
   "consecutive_empty": 0,
-  "last_update": "2026-12-17T05:47:46.461093"
+  "last_update": "2026-12-18T05:16:34.033214"
 }
