@@ -1,5 +1,109 @@
 {
   "records": {
+    "09c406dcb8ad9305": {
+      "first_seen": "2026-12-22T06:40:53.595857",
+      "last_pushed": "2026-12-22T06:40:53.595857",
+      "push_count": 1,
+      "last_score": 5,
+      "title": "派评 | 近期值得关注的 App",
+      "source": "少数派"
+    },
+    "4adfc16fce25ad36": {
+      "first_seen": "2026-12-22T06:40:53.595855",
+      "last_pushed": "2026-12-22T06:40:53.595855",
+      "push_count": 1,
+      "last_score": 4,
+      "title": "公司想采购一批 Claude 账号，不考虑中转站，现在有什么好的办法搞到官方账号吗？",
+      "source": "V2EX"
+    },
+    "bd5368e4717c8452": {
+      "first_seen": "2026-12-22T06:40:53.595853",
+      "last_pushed": "2026-12-22T06:40:53.595853",
+      "push_count": 1,
+      "last_score": 4,
+      "title": "北京 vs 成都医疗资源差距",
+      "source": "V2EX"
+    },
+    "0c292a4ba4dc8da2": {
+      "first_seen": "2026-12-22T06:40:53.595852",
+      "last_pushed": "2026-12-22T06:40:53.595852",
+      "push_count": 1,
+      "last_score": 4,
+      "title": "你更喜欢哪种馅儿的饺子？有没有哪种馅儿惊艳过你？",
+      "source": "V2EX"
+    },
+    "8acadb16089be81b": {
+      "first_seen": "2026-12-22T06:40:53.595849",
+      "last_pushed": "2026-12-22T06:40:53.595849",
+      "push_count": 1,
+      "last_score": 4,
+      "title": "去年送马币，今年送羊币！｜老倔驴大 A 开户巨靠谱赞助播出",
+      "source": "V2EX"
+    },
+    "9044facdb963283e": {
+      "first_seen": "2026-12-22T06:40:53.595846",
+      "last_pushed": "2026-12-22T06:40:53.595846",
+      "push_count": 1,
+      "last_score": 4,
+      "title": "为什么非要用顶级模型？",
+      "source": "V2EX"
+    },
+    "54b4e0fe83bd4990": {
+      "first_seen": "2026-12-22T06:40:53.595844",
+      "last_pushed": "2026-12-22T06:40:53.595844",
+      "push_count": 1,
+      "last_score": 4,
+      "title": "考研失败了,我该怎么办",
+      "source": "V2EX"
+    },
+    "e3056ec00937a36f": {
+      "first_seen": "2026-12-22T06:40:53.595842",
+      "last_pushed": "2026-12-22T06:40:53.595842",
+      "push_count": 1,
+      "last_score": 4,
+      "title": "年底最让人感动的 prompt",
+      "source": "V2EX"
+    },
+    "58f30166cf888614": {
+      "first_seen": "2026-12-22T06:40:53.595840",
+      "last_pushed": "2026-12-22T06:40:53.595840",
+      "push_count": 1,
+      "last_score": 4,
+      "title": "20261221 WORLD",
+      "source": "V2EX"
+    },
+    "6ad096f9021f5249": {
+      "first_seen": "2026-12-22T06:40:53.595838",
+      "last_pushed": "2026-12-22T06:40:53.595838",
+      "push_count": 1,
+      "last_score": 5,
+      "title": "尽管只有 70% 接近我理想中的样子，但依然是我又美又好住的家",
+      "source": "少数派"
+    },
+    "10960f3d6d82d7d3": {
+      "first_seen": "2026-12-22T06:40:53.595836",
+      "last_pushed": "2026-12-22T06:40:53.595836",
+      "push_count": 1,
+      "last_score": 6,
+      "title": "感觉今年过得特别快，是年龄大了，还是社交媒体和 AI 的影响？",
+      "source": "V2EX"
+    },
+    "4d88e4b1e552543f": {
+      "first_seen": "2026-12-22T06:40:53.595834",
+      "last_pushed": "2026-12-22T06:40:53.595834",
+      "push_count": 1,
+      "last_score": 7,
+      "title": "派早报：OpenAI 推出 Voyager 计划与 GPT-Ada 等",
+      "source": "少数派"
+    },
+    "4b0675d062eab557": {
+      "first_seen": "2026-12-22T06:40:53.595823",
+      "last_pushed": "2026-12-22T06:40:53.595823",
+      "push_count": 1,
+      "last_score": 7,
+      "title": "回顾 2026 这一年，我的远程工作、开源与商业化",
+      "source": "少数派"
+    },
     "10655d5b7b6d7167": {
       "first_seen": "2026-12-21T05:33:59.358008",
       "last_pushed": "2026-12-21T05:33:59.358008",
@@ -15895,112 +15999,8 @@
       "last_score": 6,
       "title": "股票腰斩了,推广自己的 AI 中转站,不靠 AI 站赚钱,只是想打平 token 耗费",
       "source": "V2EX"
-    },
-    "83b80a68ac15da92": {
-      "first_seen": "2026-07-14T03:31:22.278791",
-      "last_pushed": "2026-07-14T03:31:22.278791",
-      "push_count": 1,
-      "last_score": 6,
-      "title": "继续推广我的 gpt 中转站，注册就送 28.8$余额，已稳定运行俩月有余了 稳定不跑路",
-      "source": "V2EX"
-    },
-    "3872dcbd8e4bbe98": {
-      "first_seen": "2026-07-13T03:57:58.114131",
-      "last_pushed": "2026-07-13T03:57:58.114131",
-      "push_count": 1,
-      "last_score": 4,
-      "title": "求好用的截图软件推荐",
-      "source": "V2EX"
-    },
-    "27943ebc29675dee": {
-      "first_seen": "2026-07-13T03:57:58.114128",
-      "last_pushed": "2026-07-13T03:57:58.114128",
-      "push_count": 1,
-      "last_score": 4,
-      "title": "V 友们，八月中旬旅游有值得推荐的城市吗？（国内）",
-      "source": "V2EX"
-    },
-    "d928bafdea730980": {
-      "first_seen": "2026-07-13T03:57:58.114124",
-      "last_pushed": "2026-07-13T03:57:58.114124",
-      "push_count": 1,
-      "last_score": 4,
-      "title": "像 ZCode 这种一天一更新是怎么做到的？",
-      "source": "V2EX"
-    },
-    "2d5a77f0127317a4": {
-      "first_seen": "2026-07-13T03:57:58.114121",
-      "last_pushed": "2026-07-13T03:57:58.114121",
-      "push_count": 1,
-      "last_score": 4,
-      "title": "奔三 感觉自己漂泊不定 怎么规划人生",
-      "source": "V2EX"
-    },
-    "6a37278a372f41e5": {
-      "first_seen": "2026-07-13T03:57:58.114118",
-      "last_pushed": "2026-07-13T03:57:58.114118",
-      "push_count": 1,
-      "last_score": 4,
-      "title": "老家修路，简单聊一下村里那无敌的村主任。",
-      "source": "V2EX"
-    },
-    "93efea450adfb638": {
-      "first_seen": "2026-07-13T03:57:58.114114",
-      "last_pushed": "2026-07-13T03:57:58.114114",
-      "push_count": 1,
-      "last_score": 4,
-      "title": "[重发下] 亏 105 万，今天我卖掉了惠州的房子。",
-      "source": "V2EX"
-    },
-    "5a155bd47f1cb5a6": {
-      "first_seen": "2026-07-13T03:57:58.114111",
-      "last_pushed": "2026-07-13T03:57:58.114111",
-      "push_count": 1,
-      "last_score": 4,
-      "title": "被对象骂太穷，要我涨薪，要我跳槽去上海",
-      "source": "V2EX"
-    },
-    "0ba54fbe2759b167": {
-      "first_seen": "2026-07-13T03:57:58.114108",
-      "last_pushed": "2026-07-13T03:57:58.114108",
-      "push_count": 1,
-      "last_score": 6,
-      "title": "突然发现 chatgpt 语音多了 live 功能，感觉练口语挺好的",
-      "source": "V2EX"
-    },
-    "f083b0fb88ce152e": {
-      "first_seen": "2026-07-13T03:57:58.114104",
-      "last_pushed": "2026-07-13T03:57:58.114104",
-      "push_count": 1,
-      "last_score": 6,
-      "title": "有哪些词让你一看到就觉得是 AI 写的？",
-      "source": "V2EX"
-    },
-    "4796ddd96f8a9955": {
-      "first_seen": "2026-07-13T03:57:58.114101",
-      "last_pushed": "2026-07-13T03:57:58.114101",
-      "push_count": 1,
-      "last_score": 6,
-      "title": "用 GPT Pro 20x 和 Claude Max 20x 的全部周限额跑 GPT5.6 Sol ",
-      "source": "V2EX"
-    },
-    "cb40e51de29a25ad": {
-      "first_seen": "2026-07-13T03:57:58.114097",
-      "last_pushed": "2026-07-13T03:57:58.114097",
-      "push_count": 1,
-      "last_score": 7,
-      "title": "派早报：苹果起诉 OpenAI 窃取商业机密",
-      "source": "少数派"
-    },
-    "e94f09d67ca4e9d6": {
-      "first_seen": "2026-07-13T03:57:58.114088",
-      "last_pushed": "2026-07-13T03:57:58.114088",
-      "push_count": 1,
-      "last_score": 7,
-      "title": "你这图「保真」吗？AI 生图时代的信息防伪",
-      "source": "少数派"
     }
   },
   "consecutive_empty": 0,
-  "last_update": "2026-12-21T05:33:59.358579"
+  "last_update": "2026-12-22T06:40:53.596372"
 }
