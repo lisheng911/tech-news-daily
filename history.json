@@ -1,5 +1,109 @@
 {
   "records": {
+    "7f64a7b5225fff08": {
+      "first_seen": "2026-12-23T05:57:33.890570",
+      "last_pushed": "2026-12-23T05:57:33.890570",
+      "push_count": 1,
+      "last_score": 5,
+      "title": "App+1｜lil babel：集不同语言的独特表达，建大同世界的小巴别塔",
+      "source": "少数派"
+    },
+    "9d14e59c508f8ab0": {
+      "first_seen": "2026-12-23T05:57:33.890569",
+      "last_pushed": "2026-12-23T05:57:33.890569",
+      "push_count": 1,
+      "last_score": 4,
+      "title": "普通上班族如何坚持一周五练？",
+      "source": "V2EX"
+    },
+    "ef779a74853856fc": {
+      "first_seen": "2026-12-23T05:57:33.890567",
+      "last_pushed": "2026-12-23T05:57:33.890567",
+      "push_count": 1,
+      "last_score": 4,
+      "title": "今年你换手机了吗？",
+      "source": "V2EX"
+    },
+    "2162ae95aae6ceb1": {
+      "first_seen": "2026-12-23T05:57:33.890566",
+      "last_pushed": "2026-12-23T05:57:33.890566",
+      "push_count": 1,
+      "last_score": 4,
+      "title": "这次 115 只需 1800 就能开通长期高级会员",
+      "source": "V2EX"
+    },
+    "94ac805ddd7eb173": {
+      "first_seen": "2026-12-23T05:57:33.890565",
+      "last_pushed": "2026-12-23T05:57:33.890565",
+      "push_count": 1,
+      "last_score": 4,
+      "title": "90-94 年出生，没结婚的人还有可能结婚吗",
+      "source": "V2EX"
+    },
+    "4c7e6ecd0f3ed586": {
+      "first_seen": "2026-12-23T05:57:33.890563",
+      "last_pushed": "2026-12-23T05:57:33.890563",
+      "push_count": 1,
+      "last_score": 4,
+      "title": "$99 年付 google pro 居然被退款了",
+      "source": "V2EX"
+    },
+    "fb922225187e34f5": {
+      "first_seen": "2026-12-23T05:57:33.890561",
+      "last_pushed": "2026-12-23T05:57:33.890561",
+      "push_count": 1,
+      "last_score": 4,
+      "title": "相亲对象说我不会来事",
+      "source": "V2EX"
+    },
+    "b994f044fb6e5610": {
+      "first_seen": "2026-12-23T05:57:33.890560",
+      "last_pushed": "2026-12-23T05:57:33.890560",
+      "push_count": 1,
+      "last_score": 5,
+      "title": "社区速递 171｜iPhone Duo、宜家星星灯与派友们的年度使用数据",
+      "source": "少数派"
+    },
+    "4b630186fc064f7c": {
+      "first_seen": "2026-12-23T05:57:33.890559",
+      "last_pushed": "2026-12-23T05:57:33.890559",
+      "push_count": 1,
+      "last_score": 5,
+      "title": "派早报：《塞尔达传说》真人电影预告公布等",
+      "source": "少数派"
+    },
+    "523de86f521cde3c": {
+      "first_seen": "2026-12-23T05:57:33.890557",
+      "last_pushed": "2026-12-23T05:57:33.890557",
+      "push_count": 1,
+      "last_score": 5,
+      "title": "使用 iPhone Duo 30 天后，我为什么更少使用我的 iPad",
+      "source": "少数派"
+    },
+    "56b884019236ef56": {
+      "first_seen": "2026-12-23T05:57:33.890556",
+      "last_pushed": "2026-12-23T05:57:33.890556",
+      "push_count": 1,
+      "last_score": 6,
+      "title": "[XLLM 福利] 新人免费领 ￥6，国模自部署无限制无道德无审查模型!",
+      "source": "V2EX"
+    },
+    "c649ed3a38a21c08": {
+      "first_seen": "2026-12-23T05:57:33.890554",
+      "last_pushed": "2026-12-23T05:57:33.890554",
+      "push_count": 1,
+      "last_score": 6,
+      "title": "黑五订购的 Google AI Pro 突然被退款了",
+      "source": "V2EX"
+    },
+    "9b2f80013f772892": {
+      "first_seen": "2026-12-23T05:57:33.890546",
+      "last_pushed": "2026-12-23T05:57:33.890546",
+      "push_count": 1,
+      "last_score": 6,
+      "title": "你们真的分得清 ai 的强弱吗?",
+      "source": "V2EX"
+    },
     "09c406dcb8ad9305": {
       "first_seen": "2026-12-22T06:40:53.595857",
       "last_pushed": "2026-12-22T06:40:53.595857",
@@ -15895,112 +15999,8 @@
       "last_score": 4,
       "title": "就想问一句，你们老婆也是上班电话是都默认静音，电话不接么？",
       "source": "V2EX"
-    },
-    "5ba5b4e4e7d57f91": {
-      "first_seen": "2026-07-15T03:31:34.201187",
-      "last_pushed": "2026-07-15T03:31:34.201187",
-      "push_count": 1,
-      "last_score": 6,
-      "title": "GPT 今天是不是特别慢？和最近取消 5 小时限额有关吗？",
-      "source": "V2EX"
-    },
-    "bac08aaecf1cca7e": {
-      "first_seen": "2026-07-14T03:31:22.278836",
-      "last_pushed": "2026-07-14T03:31:22.278836",
-      "push_count": 1,
-      "last_score": 4,
-      "title": "小孩马上高一,但是想学信奥赛 c++,有什么学 c++的书推荐?",
-      "source": "V2EX"
-    },
-    "6b2374c69400284a": {
-      "first_seen": "2026-07-14T03:31:22.278834",
-      "last_pushed": "2026-07-14T03:31:22.278834",
-      "push_count": 1,
-      "last_score": 4,
-      "title": "中年男性身体每况愈下问与答",
-      "source": "V2EX"
-    },
-    "d8ac7890d19e357b": {
-      "first_seen": "2026-07-14T03:31:22.278831",
-      "last_pushed": "2026-07-14T03:31:22.278831",
-      "push_count": 1,
-      "last_score": 4,
-      "title": "jav.hk 这域名做什么站比较好？",
-      "source": "V2EX"
-    },
-    "ec164846dd70a618": {
-      "first_seen": "2026-07-14T03:31:22.278829",
-      "last_pushed": "2026-07-14T03:31:22.278829",
-      "push_count": 1,
-      "last_score": 4,
-      "title": "今日职场 PUA 大赏",
-      "source": "V2EX"
-    },
-    "e260237b17c1c054": {
-      "first_seen": "2026-07-14T03:31:22.278826",
-      "last_pushed": "2026-07-14T03:31:22.278826",
-      "push_count": 1,
-      "last_score": 4,
-      "title": "纯粹热爱，做了个拼写单词句子学习的英语软件，给 v 站的朋友发送终身会员！",
-      "source": "V2EX"
-    },
-    "82786b477e1ff842": {
-      "first_seen": "2026-07-14T03:31:22.278822",
-      "last_pushed": "2026-07-14T03:31:22.278822",
-      "push_count": 1,
-      "last_score": 4,
-      "title": "“万一免五”股票基金大笑脸低佣开户，抽键盘迈从 Ace 68 V2；鼠标迈从 A7 V3 PRO+。",
-      "source": "V2EX"
-    },
-    "ffe0a98cecc160c2": {
-      "first_seen": "2026-07-14T03:31:22.278818",
-      "last_pushed": "2026-07-14T03:31:22.278818",
-      "push_count": 1,
-      "last_score": 4,
-      "title": "好了，已经第 5 个号了，可是 TMD 还是离不开他。A➗",
-      "source": "V2EX"
-    },
-    "bcf80966c90529e5": {
-      "first_seen": "2026-07-14T03:31:22.278815",
-      "last_pushed": "2026-07-14T03:31:22.278815",
-      "push_count": 1,
-      "last_score": 4,
-      "title": "31 岁程序员，农村家庭出身，有娃以后突然感觉压力巨大，想听听大家怎么走过这个阶段",
-      "source": "V2EX"
-    },
-    "54b60400ce7ce9e9": {
-      "first_seen": "2026-07-14T03:31:22.278812",
-      "last_pushed": "2026-07-14T03:31:22.278812",
-      "push_count": 1,
-      "last_score": 5,
-      "title": "依江伴湖，树影连绵：南昌公园散步指南",
-      "source": "少数派"
-    },
-    "1deaff187336704e": {
-      "first_seen": "2026-07-14T03:31:22.278808",
-      "last_pushed": "2026-07-14T03:31:22.278808",
-      "push_count": 1,
-      "last_score": 5,
-      "title": "具透 Plus：Android 17 的应用内存限制；谈谈 macOS 和 Linux 如何运行可执",
-      "source": "少数派"
-    },
-    "2c1a29d2bd0a8535": {
-      "first_seen": "2026-07-14T03:31:22.278805",
-      "last_pushed": "2026-07-14T03:31:22.278805",
-      "push_count": 1,
-      "last_score": 5,
-      "title": "派早报：全球智能手机出货量创 13 年来最低水平等",
-      "source": "少数派"
-    },
-    "46bb9624b7e6a3e0": {
-      "first_seen": "2026-07-14T03:31:22.278801",
-      "last_pushed": "2026-07-14T03:31:22.278801",
-      "push_count": 1,
-      "last_score": 6,
-      "title": "股票腰斩了,推广自己的 AI 中转站,不靠 AI 站赚钱,只是想打平 token 耗费",
-      "source": "V2EX"
     }
   },
   "consecutive_empty": 0,
-  "last_update": "2026-12-22T06:40:53.596372"
+  "last_update": "2026-12-23T05:57:33.891198"
 }
