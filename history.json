@@ -1,5 +1,101 @@
 {
   "records": {
+    "003beb3d90d4f560": {
+      "first_seen": "2026-12-25T05:56:09.183113",
+      "last_pushed": "2026-12-25T05:56:09.183113",
+      "push_count": 1,
+      "last_score": 4,
+      "title": "你在现在的公司工作多久了？请了几次假？都是为了什么？",
+      "source": "V2EX"
+    },
+    "ba97cd9e1c270412": {
+      "first_seen": "2026-12-25T05:56:09.183112",
+      "last_pushed": "2026-12-25T05:56:09.183112",
+      "push_count": 1,
+      "last_score": 4,
+      "title": "情绪价值到底是什么？",
+      "source": "V2EX"
+    },
+    "d5cc490f5eafa7b7": {
+      "first_seen": "2026-12-25T05:56:09.183110",
+      "last_pushed": "2026-12-25T05:56:09.183110",
+      "push_count": 1,
+      "last_score": 4,
+      "title": "有多少兄弟已经靠独立开发或者 OPC，稳定月入 1w+ 了？",
+      "source": "V2EX"
+    },
+    "10e751e2ba5c7159": {
+      "first_seen": "2026-12-25T05:56:09.183108",
+      "last_pushed": "2026-12-25T05:56:09.183108",
+      "push_count": 1,
+      "last_score": 4,
+      "title": "2026 年底，还有人用 intel 的 mac 吗",
+      "source": "V2EX"
+    },
+    "fc50f934c60b21a7": {
+      "first_seen": "2026-12-25T05:56:09.183105",
+      "last_pushed": "2026-12-25T05:56:09.183105",
+      "push_count": 1,
+      "last_score": 4,
+      "title": "人一定要结婚吗？",
+      "source": "V2EX"
+    },
+    "e83456f5ddbb9dec": {
+      "first_seen": "2026-12-25T05:56:09.183103",
+      "last_pushed": "2026-12-25T05:56:09.183103",
+      "push_count": 1,
+      "last_score": 5,
+      "title": "给普通影迷的发行商入门：一部电影为什么有五个蓝光版本？",
+      "source": "少数派"
+    },
+    "6b2c5ef32bdf50f5": {
+      "first_seen": "2026-12-25T05:56:09.183101",
+      "last_pushed": "2026-12-25T05:56:09.183101",
+      "push_count": 1,
+      "last_score": 5,
+      "title": "30 岁开始的养老计划，为了 80 岁还能独立拉屎",
+      "source": "少数派"
+    },
+    "f81a61dde2b05d7f": {
+      "first_seen": "2026-12-25T05:56:09.183098",
+      "last_pushed": "2026-12-25T05:56:09.183098",
+      "push_count": 1,
+      "last_score": 5,
+      "title": "派早报：腾讯混元发布 Hy4.1 flash 模型等",
+      "source": "少数派"
+    },
+    "953e465286333490": {
+      "first_seen": "2026-12-25T05:56:09.183097",
+      "last_pushed": "2026-12-25T05:56:09.183097",
+      "push_count": 1,
+      "last_score": 5,
+      "title": "怀旧手记 | WorkPad 与 Handspring：此 Palm 非彼 Palm",
+      "source": "少数派"
+    },
+    "5249fbfd0f5ec87a": {
+      "first_seen": "2026-12-25T05:56:09.183095",
+      "last_pushed": "2026-12-25T05:56:09.183095",
+      "push_count": 1,
+      "last_score": 6,
+      "title": "你有没有那些之前一个人想做但做不到, 现在有了 AI 实现的东西?",
+      "source": "V2EX"
+    },
+    "3e1de7e22a16d5fa": {
+      "first_seen": "2026-12-25T05:56:09.183092",
+      "last_pushed": "2026-12-25T05:56:09.183092",
+      "push_count": 1,
+      "last_score": 6,
+      "title": "[推广] TokenLite：GPT 0.05x、国模 $0.02/次、Claude 满血不降智，新",
+      "source": "V2EX"
+    },
+    "59a7db4baf1d8840": {
+      "first_seen": "2026-12-25T05:56:09.183084",
+      "last_pushed": "2026-12-25T05:56:09.183084",
+      "push_count": 1,
+      "last_score": 6,
+      "title": "把这段提示词发给你的 AI，让他吐槽你，心脏小的勿试❌",
+      "source": "V2EX"
+    },
     "b539d6d4fb72f175": {
       "first_seen": "2026-12-24T05:59:03.901633",
       "last_pushed": "2026-12-24T05:59:03.901633",
@@ -15903,104 +15999,8 @@
       "last_score": 5,
       "title": "派早报：OPPO 宣布调整旗下子品牌的全球产品策略等",
       "source": "少数派"
-    },
-    "23b0e582c3836b24": {
-      "first_seen": "2026-07-16T03:34:38.439147",
-      "last_pushed": "2026-07-16T03:34:38.439147",
-      "push_count": 1,
-      "last_score": 5,
-      "title": "派早报：国行版 Apple Intelligence 完成备案等",
-      "source": "少数派"
-    },
-    "9d49e118a5e26b1b": {
-      "first_seen": "2026-07-16T03:34:38.439144",
-      "last_pushed": "2026-07-16T03:34:38.439144",
-      "push_count": 1,
-      "last_score": 4,
-      "title": "抛砖引玉，大家觉得哪种后端语言对 vibe coding 更友好？个人认为还得是 go",
-      "source": "V2EX"
-    },
-    "87ddc8d2ce5ad690": {
-      "first_seen": "2026-07-16T03:34:38.439141",
-      "last_pushed": "2026-07-16T03:34:38.439141",
-      "push_count": 1,
-      "last_score": 4,
-      "title": "闲鱼卖 iPhone 遇到骗子",
-      "source": "V2EX"
-    },
-    "9e394878a77f185b": {
-      "first_seen": "2026-07-16T03:34:38.439139",
-      "last_pushed": "2026-07-16T03:34:38.439139",
-      "push_count": 1,
-      "last_score": 4,
-      "title": "有老哥买过亚朵星球深睡枕吗",
-      "source": "V2EX"
-    },
-    "3a6e509db0d82e5e": {
-      "first_seen": "2026-07-16T03:34:38.439136",
-      "last_pushed": "2026-07-16T03:34:38.439136",
-      "push_count": 1,
-      "last_score": 4,
-      "title": "答为什么大多数医生都会开中成药",
-      "source": "V2EX"
-    },
-    "e98c19ce630db195": {
-      "first_seen": "2026-07-16T03:34:38.439134",
-      "last_pushed": "2026-07-16T03:34:38.439134",
-      "push_count": 1,
-      "last_score": 4,
-      "title": "兄弟们 我好像毁了的我人生？（笑）",
-      "source": "V2EX"
-    },
-    "7252d16896d8aa59": {
-      "first_seen": "2026-07-16T03:34:38.439131",
-      "last_pushed": "2026-07-16T03:34:38.439131",
-      "push_count": 1,
-      "last_score": 4,
-      "title": "谈一谈中医能不能治病",
-      "source": "V2EX"
-    },
-    "7dd834917f9192cc": {
-      "first_seen": "2026-07-16T03:34:38.439128",
-      "last_pushed": "2026-07-16T03:34:38.439128",
-      "push_count": 1,
-      "last_score": 4,
-      "title": "iOS / iPadOS 27 Public Beta 公测版来了：升降级指南 & 注意事项",
-      "source": "少数派"
-    },
-    "ad3d017ff0ce6c43": {
-      "first_seen": "2026-07-16T03:34:38.439125",
-      "last_pushed": "2026-07-16T03:34:38.439125",
-      "push_count": 1,
-      "last_score": 4,
-      "title": "具透 | iOS 27 首个公开测试版来了，这些是值得你关注的新功能",
-      "source": "少数派"
-    },
-    "3de7ce82c2388471": {
-      "first_seen": "2026-07-16T03:34:38.439122",
-      "last_pushed": "2026-07-16T03:34:38.439122",
-      "push_count": 1,
-      "last_score": 4,
-      "title": "社区速递 149｜派友热议睡眠数据化、观穹 6×24 望远镜与 RG Rotate 旋转屏掌机",
-      "source": "少数派"
-    },
-    "900af839272b83f3": {
-      "first_seen": "2026-07-16T03:34:38.439118",
-      "last_pushed": "2026-07-16T03:34:38.439118",
-      "push_count": 1,
-      "last_score": 4,
-      "title": "角落新声｜从桌面「长」出来的创业空间，我靠这些好物「偷」一点清闲",
-      "source": "少数派"
-    },
-    "5419e72e15e26626": {
-      "first_seen": "2026-07-16T03:34:38.439115",
-      "last_pushed": "2026-07-16T03:34:38.439115",
-      "push_count": 1,
-      "last_score": 5,
-      "title": "具透 | iPadOS 27 首个公开测试版中你不容错过的 12 个新特性",
-      "source": "少数派"
     }
   },
   "consecutive_empty": 0,
-  "last_update": "2026-12-24T05:59:03.902244"
+  "last_update": "2026-12-25T05:56:09.183700"
 }
