@@ -1,5 +1,101 @@
 {
   "records": {
+    "0f48950735f71b4b": {
+      "first_seen": "2026-12-26T05:49:03.329241",
+      "last_pushed": "2026-12-26T05:49:03.329241",
+      "push_count": 1,
+      "last_score": 4,
+      "title": "有哪些第三方平台购买 deepseek token 值得推荐?",
+      "source": "V2EX"
+    },
+    "45d15d62a52151f8": {
+      "first_seen": "2026-12-26T05:49:03.329225",
+      "last_pushed": "2026-12-26T05:49:03.329225",
+      "push_count": 1,
+      "last_score": 4,
+      "title": "抛弃 Electron，拥抱 Rust：我给 Windows 写了一款类 Infuse 的原生 4K",
+      "source": "V2EX"
+    },
+    "61fd6ad016276323": {
+      "first_seen": "2026-12-26T05:49:03.329223",
+      "last_pushed": "2026-12-26T05:49:03.329223",
+      "push_count": 1,
+      "last_score": 4,
+      "title": "不会 Go，半小时给自己写了个内网穿透",
+      "source": "V2EX"
+    },
+    "343cd21040f46cbd": {
+      "first_seen": "2026-12-26T05:49:03.329220",
+      "last_pushed": "2026-12-26T05:49:03.329220",
+      "push_count": 1,
+      "last_score": 4,
+      "title": "做了一个工位养生 app。送码",
+      "source": "V2EX"
+    },
+    "03085273210185bb": {
+      "first_seen": "2026-12-26T05:49:03.329216",
+      "last_pushed": "2026-12-26T05:49:03.329216",
+      "push_count": 1,
+      "last_score": 4,
+      "title": "关于个人的一些内容",
+      "source": "V2EX"
+    },
+    "31793ed211691379": {
+      "first_seen": "2026-12-26T05:49:03.329212",
+      "last_pushed": "2026-12-26T05:49:03.329212",
+      "push_count": 1,
+      "last_score": 4,
+      "title": "我的视频播放器 Vidzer 正式上架 Google Play 了，支持 Emby，Plex，NAS",
+      "source": "V2EX"
+    },
+    "9805479b507fe245": {
+      "first_seen": "2026-12-26T05:49:03.329210",
+      "last_pushed": "2026-12-26T05:49:03.329210",
+      "push_count": 1,
+      "last_score": 4,
+      "title": "明年可能真的是软件公司的生死之年了，锻炼身体吧各位。",
+      "source": "V2EX"
+    },
+    "2ad7d26498be6250": {
+      "first_seen": "2026-12-26T05:49:03.329207",
+      "last_pushed": "2026-12-26T05:49:03.329207",
+      "push_count": 1,
+      "last_score": 5,
+      "title": "城市漫步指南：如果在神户悠闲地「生活」一天",
+      "source": "少数派"
+    },
+    "0f8944c9032ac8d4": {
+      "first_seen": "2026-12-26T05:49:03.329205",
+      "last_pushed": "2026-12-26T05:49:03.329205",
+      "push_count": 1,
+      "last_score": 5,
+      "title": "本周看什么 | 最近值得一看的 10 部作品",
+      "source": "少数派"
+    },
+    "e56b01ac4450248e": {
+      "first_seen": "2026-12-26T05:49:03.329202",
+      "last_pushed": "2026-12-26T05:49:03.329202",
+      "push_count": 1,
+      "last_score": 5,
+      "title": "99 元，给新的一年留一点惊喜",
+      "source": "少数派"
+    },
+    "74e4bba6defa59fa": {
+      "first_seen": "2026-12-26T05:49:03.329199",
+      "last_pushed": "2026-12-26T05:49:03.329199",
+      "push_count": 1,
+      "last_score": 6,
+      "title": "被 OpenAI Skydive 震撼到了，明年又一批人失业也许不是危言耸听",
+      "source": "V2EX"
+    },
+    "904d450f532d4ec3": {
+      "first_seen": "2026-12-26T05:49:03.329187",
+      "last_pushed": "2026-12-26T05:49:03.329187",
+      "push_count": 1,
+      "last_score": 6,
+      "title": "公司 All in AI 后，一切变得光怪陆离。",
+      "source": "V2EX"
+    },
     "003beb3d90d4f560": {
       "first_seen": "2026-12-25T05:56:09.183113",
       "last_pushed": "2026-12-25T05:56:09.183113",
@@ -15903,104 +15999,8 @@
       "last_score": 4,
       "title": "都 2026 年了，大家在外面突然想到东西，一般怎么快速记下来？",
       "source": "V2EX"
-    },
-    "7617a7deafd10810": {
-      "first_seen": "2026-07-17T03:35:07.858325",
-      "last_pushed": "2026-07-17T03:35:07.858325",
-      "push_count": 1,
-      "last_score": 4,
-      "title": "今日踩缝纫机处新奇见闻",
-      "source": "V2EX"
-    },
-    "0a65a7d34a233e7b": {
-      "first_seen": "2026-07-17T03:35:07.858322",
-      "last_pushed": "2026-07-17T03:35:07.858322",
-      "push_count": 1,
-      "last_score": 4,
-      "title": "已故妻子的 iPhone 因失窃设备保护卡在 Face ID 验证，已知锁屏及 Apple 账户密码",
-      "source": "V2EX"
-    },
-    "04a169c29f888567": {
-      "first_seen": "2026-07-17T03:35:07.858320",
-      "last_pushed": "2026-07-17T03:35:07.858320",
-      "push_count": 1,
-      "last_score": 4,
-      "title": "联通新套餐太爽了，再也不用担心流量不够用了。",
-      "source": "V2EX"
-    },
-    "47d8541c853111e1": {
-      "first_seen": "2026-07-17T03:35:07.858317",
-      "last_pushed": "2026-07-17T03:35:07.858317",
-      "push_count": 1,
-      "last_score": 4,
-      "title": "[开业福利] 和同事搭了个中转站， Codex 纯 Pro 池 0.4 倍！注册送 5 元（约 25",
-      "source": "V2EX"
-    },
-    "c889111ebeb68f22": {
-      "first_seen": "2026-07-17T03:35:07.858314",
-      "last_pushed": "2026-07-17T03:35:07.858314",
-      "push_count": 1,
-      "last_score": 4,
-      "title": "做独立开发好难，能赚到钱更难，快一年半了一个付款用户都没有",
-      "source": "V2EX"
-    },
-    "bd79034ec4199df9": {
-      "first_seen": "2026-07-17T03:35:07.858310",
-      "last_pushed": "2026-07-17T03:35:07.858310",
-      "push_count": 1,
-      "last_score": 4,
-      "title": "[抽奖] 懒猫影视发布！再送一台价值 5499 元懒猫微服！",
-      "source": "V2EX"
-    },
-    "ec5ef4c4fdca7522": {
-      "first_seen": "2026-07-17T03:35:07.858308",
-      "last_pushed": "2026-07-17T03:35:07.858308",
-      "push_count": 1,
-      "last_score": 4,
-      "title": "关于我和一个教师恋爱一年的经历",
-      "source": "V2EX"
-    },
-    "01c91a7c03e6cdbe": {
-      "first_seen": "2026-07-17T03:35:07.858305",
-      "last_pushed": "2026-07-17T03:35:07.858305",
-      "push_count": 1,
-      "last_score": 4,
-      "title": "翻译「世界杯」的赛事名称，为什么中文比日文更简洁？",
-      "source": "少数派"
-    },
-    "72ea477a39eea8e1": {
-      "first_seen": "2026-07-17T03:35:07.858303",
-      "last_pushed": "2026-07-17T03:35:07.858303",
-      "push_count": 1,
-      "last_score": 5,
-      "title": "[福利] APIBox 中转站再次送福利啦💥",
-      "source": "V2EX"
-    },
-    "e9e35bec1bcf7929": {
-      "first_seen": "2026-07-17T03:35:07.858300",
-      "last_pushed": "2026-07-17T03:35:07.858300",
-      "push_count": 1,
-      "last_score": 5,
-      "title": "具透 | macOS 27 首个公开测试版来了，这些是值得你关注的新特性",
-      "source": "少数派"
-    },
-    "fc0b35c0a30f6ca2": {
-      "first_seen": "2026-07-17T03:35:07.858297",
-      "last_pushed": "2026-07-17T03:35:07.858297",
-      "push_count": 1,
-      "last_score": 5,
-      "title": "新玩意 246｜少数派的编辑们最近买了啥？",
-      "source": "少数派"
-    },
-    "3d8e335f66d92e81": {
-      "first_seen": "2026-07-17T03:35:07.858284",
-      "last_pushed": "2026-07-17T03:35:07.858284",
-      "push_count": 1,
-      "last_score": 5,
-      "title": "派早报：OPPO 宣布调整旗下子品牌的全球产品策略等",
-      "source": "少数派"
     }
   },
   "consecutive_empty": 0,
-  "last_update": "2026-12-25T05:56:09.183700"
+  "last_update": "2026-12-26T05:49:03.329747"
 }
