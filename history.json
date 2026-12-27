@@ -1,5 +1,69 @@
 {
   "records": {
+    "41d6aa16f7786278": {
+      "first_seen": "2026-12-27T05:40:11.862376",
+      "last_pushed": "2026-12-27T05:40:11.862376",
+      "push_count": 1,
+      "last_score": 4,
+      "title": "现在感觉车漆被磕碰越来越多了",
+      "source": "V2EX"
+    },
+    "ac396fd9787e0eb1": {
+      "first_seen": "2026-12-27T05:40:11.862374",
+      "last_pushed": "2026-12-27T05:40:11.862374",
+      "push_count": 1,
+      "last_score": 4,
+      "title": "部署在 cloudflare 上的网站国内不翻墙几乎无法打开，有啥解决办法吗？",
+      "source": "V2EX"
+    },
+    "09eccbc8461e6811": {
+      "first_seen": "2026-12-27T05:40:11.862372",
+      "last_pushed": "2026-12-27T05:40:11.862372",
+      "push_count": 1,
+      "last_score": 4,
+      "title": "谁再说中国没有纳税人概念的就跟他急",
+      "source": "V2EX"
+    },
+    "4fe4c443335c0a4f": {
+      "first_seen": "2026-12-27T05:40:11.862370",
+      "last_pushed": "2026-12-27T05:40:11.862370",
+      "push_count": 1,
+      "last_score": 4,
+      "title": "deepseek harness 越开发问题越多",
+      "source": "V2EX"
+    },
+    "afcfef62927c4c86": {
+      "first_seen": "2026-12-27T05:40:11.862368",
+      "last_pushed": "2026-12-27T05:40:11.862368",
+      "push_count": 1,
+      "last_score": 4,
+      "title": "兄弟们，我还是购买了 115 永 v",
+      "source": "V2EX"
+    },
+    "0a4d68837210fe8d": {
+      "first_seen": "2026-12-27T05:40:11.862367",
+      "last_pushed": "2026-12-27T05:40:11.862367",
+      "push_count": 1,
+      "last_score": 6,
+      "title": "Tibo，gpt 明天还能再来一次重置吗",
+      "source": "V2EX"
+    },
+    "39cc1df020270e82": {
+      "first_seen": "2026-12-27T05:40:11.862365",
+      "last_pushed": "2026-12-27T05:40:11.862365",
+      "push_count": 1,
+      "last_score": 6,
+      "title": "0.006 一张的 gpt-image 生图大家需要吗",
+      "source": "V2EX"
+    },
+    "242372a418340345": {
+      "first_seen": "2026-12-27T05:40:11.862354",
+      "last_pushed": "2026-12-27T05:40:11.862354",
+      "push_count": 1,
+      "last_score": 6,
+      "title": "AI 时代的暴论：大专生+AI > 985",
+      "source": "V2EX"
+    },
     "0f48950735f71b4b": {
       "first_seen": "2026-12-26T05:49:03.329241",
       "last_pushed": "2026-12-26T05:49:03.329241",
@@ -15935,72 +15999,8 @@
       "last_score": 4,
       "title": "深圳的西瓜是镶了金边吗，这么贵",
       "source": "V2EX"
-    },
-    "aa64b1052f5f63da": {
-      "first_seen": "2026-07-18T03:29:18.426114",
-      "last_pushed": "2026-07-18T03:29:18.426114",
-      "push_count": 1,
-      "last_score": 4,
-      "title": "8 年前端，已厌倦目前的每天做不完的需求，是否该离职？",
-      "source": "V2EX"
-    },
-    "716d42c06de95630": {
-      "first_seen": "2026-07-18T03:29:18.426111",
-      "last_pushed": "2026-07-18T03:29:18.426111",
-      "push_count": 1,
-      "last_score": 4,
-      "title": "我知道已经跌的不敢打开账户了，所以连讨论的帖子都没有吗？",
-      "source": "V2EX"
-    },
-    "b6de306558504d25": {
-      "first_seen": "2026-07-18T03:29:18.426109",
-      "last_pushed": "2026-07-18T03:29:18.426109",
-      "push_count": 1,
-      "last_score": 4,
-      "title": "为什么跟着教程做饭，和饭店比总感觉差了点？",
-      "source": "V2EX"
-    },
-    "543d4a1267a82f46": {
-      "first_seen": "2026-07-18T03:29:18.426107",
-      "last_pushed": "2026-07-18T03:29:18.426107",
-      "push_count": 1,
-      "last_score": 4,
-      "title": "在 nga 看到一个帖子, 说拼多多会监控用户手机屏幕, 试了下竟然是真的",
-      "source": "V2EX"
-    },
-    "e2bacdc707c53b04": {
-      "first_seen": "2026-07-18T03:29:18.426095",
-      "last_pushed": "2026-07-18T03:29:18.426095",
-      "push_count": 1,
-      "last_score": 5,
-      "title": "具透 | watchOS 27 公测版一览：动态应用网格、Liquid Glass 微调……",
-      "source": "少数派"
-    },
-    "f3328e698292dfac": {
-      "first_seen": "2026-07-17T03:35:07.858332",
-      "last_pushed": "2026-07-17T03:35:07.858332",
-      "push_count": 1,
-      "last_score": 4,
-      "title": "预算 20w，家庭用车，有推荐的吗？",
-      "source": "V2EX"
-    },
-    "2b4ade2f711ea79c": {
-      "first_seen": "2026-07-17T03:35:07.858329",
-      "last_pushed": "2026-07-17T03:35:07.858329",
-      "push_count": 1,
-      "last_score": 5,
-      "title": "Apple 高校优惠活动开始了，今年有些不一样",
-      "source": "少数派"
-    },
-    "e150b2f5120cac42": {
-      "first_seen": "2026-07-17T03:35:07.858327",
-      "last_pushed": "2026-07-17T03:35:07.858327",
-      "push_count": 1,
-      "last_score": 4,
-      "title": "都 2026 年了，大家在外面突然想到东西，一般怎么快速记下来？",
-      "source": "V2EX"
     }
   },
   "consecutive_empty": 0,
-  "last_update": "2026-12-26T05:49:03.329747"
+  "last_update": "2026-12-27T05:40:11.862844"
 }
