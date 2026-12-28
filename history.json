@@ -1,5 +1,109 @@
 {
   "records": {
+    "35e54aa395bf4542": {
+      "first_seen": "2026-12-28T06:21:15.703374",
+      "last_pushed": "2026-12-28T06:21:15.703374",
+      "push_count": 1,
+      "last_score": 7,
+      "title": "一日一技 | 用 BetterTouchTool 让双 Mac 跨屏共享触控板手势",
+      "source": "少数派"
+    },
+    "fc160cf64969c574": {
+      "first_seen": "2026-12-28T06:21:15.703371",
+      "last_pushed": "2026-12-28T06:21:15.703371",
+      "push_count": 1,
+      "last_score": 4,
+      "title": "为啥 b 站一直不优化视频播放音画不同步的问题？",
+      "source": "V2EX"
+    },
+    "41b9ba096abf0d67": {
+      "first_seen": "2026-12-28T06:21:15.703368",
+      "last_pushed": "2026-12-28T06:21:15.703368",
+      "push_count": 1,
+      "last_score": 4,
+      "title": "现在还有纯人工写的技术文章 blog 吗",
+      "source": "V2EX"
+    },
+    "edaf4ed8fa512433": {
+      "first_seen": "2026-12-28T06:21:15.703365",
+      "last_pushed": "2026-12-28T06:21:15.703365",
+      "push_count": 1,
+      "last_score": 4,
+      "title": "百度外包岗位是否考虑入职？",
+      "source": "V2EX"
+    },
+    "cb998ba21c949e15": {
+      "first_seen": "2026-12-28T06:21:15.703362",
+      "last_pushed": "2026-12-28T06:21:15.703362",
+      "push_count": 1,
+      "last_score": 4,
+      "title": "总结一下 claude 被封后，这半个月的损失",
+      "source": "V2EX"
+    },
+    "f165aacd1df65a4f": {
+      "first_seen": "2026-12-28T06:21:15.703359",
+      "last_pushed": "2026-12-28T06:21:15.703359",
+      "push_count": 1,
+      "last_score": 4,
+      "title": "其实对开发岗位而言，记考勤没有任何意义",
+      "source": "V2EX"
+    },
+    "26478450fa692ef5": {
+      "first_seen": "2026-12-28T06:21:15.703355",
+      "last_pushed": "2026-12-28T06:21:15.703355",
+      "push_count": 1,
+      "last_score": 4,
+      "title": "大睡理论，你们相信吗",
+      "source": "V2EX"
+    },
+    "686b169b7053c8bc": {
+      "first_seen": "2026-12-28T06:21:15.703352",
+      "last_pushed": "2026-12-28T06:21:15.703352",
+      "push_count": 1,
+      "last_score": 4,
+      "title": "忍无可忍，无法沟通，求整治楼上吵闹手段",
+      "source": "V2EX"
+    },
+    "12f8e599086f2a69": {
+      "first_seen": "2026-12-28T06:21:15.703349",
+      "last_pushed": "2026-12-28T06:21:15.703349",
+      "push_count": 1,
+      "last_score": 4,
+      "title": "假如明天就要失业，接下来有什么打算？",
+      "source": "V2EX"
+    },
+    "c3ae0fcb993acc18": {
+      "first_seen": "2026-12-28T06:21:15.703347",
+      "last_pushed": "2026-12-28T06:21:15.703347",
+      "push_count": 1,
+      "last_score": 4,
+      "title": "36 岁程序员，远程开发，认真找对象（男找女）",
+      "source": "V2EX"
+    },
+    "277efb0cb40823d4": {
+      "first_seen": "2026-12-28T06:21:15.703343",
+      "last_pushed": "2026-12-28T06:21:15.703343",
+      "push_count": 1,
+      "last_score": 4,
+      "title": "赶在 2026 的尾巴,签署了无限期合同.",
+      "source": "V2EX"
+    },
+    "4af7eff0dd28463c": {
+      "first_seen": "2026-12-28T06:21:15.703340",
+      "last_pushed": "2026-12-28T06:21:15.703340",
+      "push_count": 1,
+      "last_score": 5,
+      "title": "派早报：国补带动销售超 2.4 万亿，将优化实施机制",
+      "source": "少数派"
+    },
+    "f090c50c1e1ab23f": {
+      "first_seen": "2026-12-28T06:21:15.703329",
+      "last_pushed": "2026-12-28T06:21:15.703329",
+      "push_count": 1,
+      "last_score": 7,
+      "title": "都在劝你「睡大觉」等更强的 AI，年轻人真能躺平吗？",
+      "source": "少数派"
+    },
     "41d6aa16f7786278": {
       "first_seen": "2026-12-27T05:40:11.862376",
       "last_pushed": "2026-12-27T05:40:11.862376",
@@ -15895,112 +15999,8 @@
       "last_score": 4,
       "title": "兄弟们，关于 Macbook 血的教训！ MacOS 比 Win 更逆天！",
       "source": "V2EX"
-    },
-    "90b422a115cf6436": {
-      "first_seen": "2026-07-19T03:51:52.892554",
-      "last_pushed": "2026-07-19T03:51:52.892554",
-      "push_count": 1,
-      "last_score": 4,
-      "title": "2026，我将博客部署到了 Cloudflare（CF）",
-      "source": "V2EX"
-    },
-    "cb566b2839a07c8c": {
-      "first_seen": "2026-07-19T03:51:52.892550",
-      "last_pushed": "2026-07-19T03:51:52.892550",
-      "push_count": 1,
-      "last_score": 4,
-      "title": "我发现真的只有互联网行业自己卷死自己，自己把自己的工作整没了。",
-      "source": "V2EX"
-    },
-    "4d141bd47f4c7bc1": {
-      "first_seen": "2026-07-19T03:51:52.892547",
-      "last_pushed": "2026-07-19T03:51:52.892547",
-      "push_count": 1,
-      "last_score": 4,
-      "title": "投资建议：自有宅基地建房出租。",
-      "source": "V2EX"
-    },
-    "9077a1d9c252d617": {
-      "first_seen": "2026-07-19T03:51:52.892545",
-      "last_pushed": "2026-07-19T03:51:52.892545",
-      "push_count": 1,
-      "last_score": 4,
-      "title": "裁员 n+1，已签解除合同，社保和公积金还能要求公司补吗？",
-      "source": "V2EX"
-    },
-    "43521a327ee12359": {
-      "first_seen": "2026-07-19T03:51:52.892542",
-      "last_pushed": "2026-07-19T03:51:52.892542",
-      "push_count": 1,
-      "last_score": 4,
-      "title": "小米 NAS 拆解与初步上手：它会是你的第一台 NAS 吗？",
-      "source": "少数派"
-    },
-    "a39aa16f4f797486": {
-      "first_seen": "2026-07-19T03:51:52.892539",
-      "last_pushed": "2026-07-19T03:51:52.892539",
-      "push_count": 1,
-      "last_score": 6,
-      "title": "AI 写代码的时候总是使用大量的辅助函数，应该如何处理？",
-      "source": "V2EX"
-    },
-    "a87d2fec6a05f02c": {
-      "first_seen": "2026-07-19T03:51:52.892535",
-      "last_pushed": "2026-07-19T03:51:52.892535",
-      "push_count": 1,
-      "last_score": 6,
-      "title": "完全没有编程经验能否依靠 AI 开发一些小软件",
-      "source": "V2EX"
-    },
-    "60b5e713b5b9d6d7": {
-      "first_seen": "2026-07-19T03:51:52.892523",
-      "last_pushed": "2026-07-19T03:51:52.892523",
-      "push_count": 1,
-      "last_score": 6,
-      "title": "大家用 AI 写代码真实感受是啥？",
-      "source": "V2EX"
-    },
-    "ddd050fdb5fe8be4": {
-      "first_seen": "2026-07-18T03:29:18.426124",
-      "last_pushed": "2026-07-18T03:29:18.426124",
-      "push_count": 1,
-      "last_score": 4,
-      "title": "强烈推荐一款性价比极高的 Linux 本搞 vibe coding",
-      "source": "V2EX"
-    },
-    "df9fa4b5615565d2": {
-      "first_seen": "2026-07-18T03:29:18.426122",
-      "last_pushed": "2026-07-18T03:29:18.426122",
-      "push_count": 1,
-      "last_score": 4,
-      "title": "UniGetUI：可能是 Windows 下最好用的应用商店",
-      "source": "少数派"
-    },
-    "2a0927a4c895deb2": {
-      "first_seen": "2026-07-18T03:29:18.426119",
-      "last_pushed": "2026-07-18T03:29:18.426119",
-      "push_count": 1,
-      "last_score": 4,
-      "title": "kimi k3 买的 199 会员，终于有随便用的感觉了",
-      "source": "V2EX"
-    },
-    "613d7c3d66c5185e": {
-      "first_seen": "2026-07-18T03:29:18.426117",
-      "last_pushed": "2026-07-18T03:29:18.426117",
-      "push_count": 1,
-      "last_score": 4,
-      "title": "现在中国哪里还能看到肉眼看到银河？",
-      "source": "V2EX"
-    },
-    "8d5b82822dabdc15": {
-      "first_seen": "2026-07-18T03:29:18.426115",
-      "last_pushed": "2026-07-18T03:29:18.426115",
-      "push_count": 1,
-      "last_score": 4,
-      "title": "深圳的西瓜是镶了金边吗，这么贵",
-      "source": "V2EX"
     }
   },
   "consecutive_empty": 0,
-  "last_update": "2026-12-27T05:40:11.862844"
+  "last_update": "2026-12-28T06:21:15.704289"
 }
