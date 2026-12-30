@@ -1,5 +1,133 @@
 {
   "records": {
+    "fbb698d5577ff85f": {
+      "first_seen": "2026-12-30T06:16:57.330610",
+      "last_pushed": "2026-12-30T06:16:57.330610",
+      "push_count": 1,
+      "last_score": 4,
+      "title": "2027 电摩求推荐",
+      "source": "V2EX"
+    },
+    "0773cdac86452047": {
+      "first_seen": "2026-12-30T06:16:57.330607",
+      "last_pushed": "2026-12-30T06:16:57.330607",
+      "push_count": 1,
+      "last_score": 4,
+      "title": "派评 | 近期值得关注的 App",
+      "source": "少数派"
+    },
+    "9062f326186d730f": {
+      "first_seen": "2026-12-30T06:16:57.330605",
+      "last_pushed": "2026-12-30T06:16:57.330605",
+      "push_count": 1,
+      "last_score": 4,
+      "title": "App+1｜LightLog：把信息和日志放进手机，给热爱胶片摄影的你",
+      "source": "少数派"
+    },
+    "e1e332130fa038ca": {
+      "first_seen": "2026-12-30T06:16:57.330602",
+      "last_pushed": "2026-12-30T06:16:57.330602",
+      "push_count": 1,
+      "last_score": 5,
+      "title": "App+1 | TypingVE：用 Vim 或 Emacs 的方式全局移动光标",
+      "source": "少数派"
+    },
+    "c8180a73f59399b5": {
+      "first_seen": "2026-12-30T06:16:57.330600",
+      "last_pushed": "2026-12-30T06:16:57.330600",
+      "push_count": 1,
+      "last_score": 6,
+      "title": "我非常推荐各位程序员去 X 上运营一下个人的 X 账号,不管是开源还是商业推广都有不错的效果。",
+      "source": "V2EX"
+    },
+    "9f29cd3274872530": {
+      "first_seen": "2026-12-30T06:16:57.330597",
+      "last_pushed": "2026-12-30T06:16:57.330597",
+      "push_count": 1,
+      "last_score": 7,
+      "title": "社区速递 172｜徕卡 Q2 Monochrom、国行 Apple 智能与派友 AI 账单",
+      "source": "少数派"
+    },
+    "f9bd86a700b69ec6": {
+      "first_seen": "2026-12-30T06:16:57.330594",
+      "last_pushed": "2026-12-30T06:16:57.330594",
+      "push_count": 1,
+      "last_score": 4,
+      "title": "一年一度，私企老登的服从性测试，公司群里的信息",
+      "source": "V2EX"
+    },
+    "1ba0380e1ce05541": {
+      "first_seen": "2026-12-30T06:16:57.330591",
+      "last_pushed": "2026-12-30T06:16:57.330591",
+      "push_count": 1,
+      "last_score": 4,
+      "title": "新时代乞丐",
+      "source": "V2EX"
+    },
+    "dcd0adc02936e5d8": {
+      "first_seen": "2026-12-30T06:16:57.330588",
+      "last_pushed": "2026-12-30T06:16:57.330588",
+      "push_count": 1,
+      "last_score": 4,
+      "title": "虽然我也痛恨 anthropic，但悲观的觉得，A/的地位可能会越来越稳",
+      "source": "V2EX"
+    },
+    "1fcba93453c1ace2": {
+      "first_seen": "2026-12-30T06:16:57.330584",
+      "last_pushed": "2026-12-30T06:16:57.330584",
+      "push_count": 1,
+      "last_score": 4,
+      "title": "老婆的 iphone15 pro max 512 只剩下 10g 了",
+      "source": "V2EX"
+    },
+    "33d5ea91aec981e7": {
+      "first_seen": "2026-12-30T06:16:57.330581",
+      "last_pushed": "2026-12-30T06:16:57.330581",
+      "push_count": 1,
+      "last_score": 4,
+      "title": "40 岁的职场老狗，我的幸与不幸。",
+      "source": "V2EX"
+    },
+    "e27d3c0042ddc5f2": {
+      "first_seen": "2026-12-30T06:16:57.330579",
+      "last_pushed": "2026-12-30T06:16:57.330579",
+      "push_count": 1,
+      "last_score": 4,
+      "title": "有孩子的家庭，今年冬天你们家仔生病了吗",
+      "source": "V2EX"
+    },
+    "a27fa0aa1206cfcb": {
+      "first_seen": "2026-12-30T06:16:57.330576",
+      "last_pushed": "2026-12-30T06:16:57.330576",
+      "push_count": 1,
+      "last_score": 4,
+      "title": "夫妻异地，过年回哪里过年",
+      "source": "V2EX"
+    },
+    "6620186adee0111c": {
+      "first_seen": "2026-12-30T06:16:57.330573",
+      "last_pushed": "2026-12-30T06:16:57.330573",
+      "push_count": 1,
+      "last_score": 4,
+      "title": "派早报：Anthropic 被发现在 Claude 客户端中内置设备扫描模组等",
+      "source": "少数派"
+    },
+    "441924842fcc08e3": {
+      "first_seen": "2026-12-30T06:16:57.330570",
+      "last_pushed": "2026-12-30T06:16:57.330570",
+      "push_count": 1,
+      "last_score": 5,
+      "title": "对话 INFTYLAB：一个「设计师团队」的产品哲学",
+      "source": "少数派"
+    },
+    "af81680c30fa0cfd": {
+      "first_seen": "2026-12-30T06:16:57.330560",
+      "last_pushed": "2026-12-30T06:16:57.330560",
+      "push_count": 1,
+      "last_score": 5,
+      "title": "派早报：摩尔线程发布 MTT S180 显卡等多款新品、2027 年两新政策公布等",
+      "source": "少数派"
+    },
     "312a162826706808": {
       "first_seen": "2026-12-29T07:00:59.016839",
       "last_pushed": "2026-12-29T07:00:59.016839",
@@ -15871,136 +15999,8 @@
       "last_score": 6,
       "title": "最近在 github 上看到很多所谓开源量化交易系统",
       "source": "V2EX"
-    },
-    "1b51252e2d62d255": {
-      "first_seen": "2026-07-21T03:43:04.825344",
-      "last_pushed": "2026-07-21T03:43:04.825344",
-      "push_count": 1,
-      "last_score": 5,
-      "title": "派评 | 近期值得关注的 App",
-      "source": "少数派"
-    },
-    "b0ebfc319689b797": {
-      "first_seen": "2026-07-21T03:43:04.825338",
-      "last_pushed": "2026-07-21T03:43:04.825338",
-      "push_count": 1,
-      "last_score": 6,
-      "title": "有什么比较丝滑的远程桌面工具",
-      "source": "V2EX"
-    },
-    "dd84dc028c57f83c": {
-      "first_seen": "2026-07-21T03:43:04.825335",
-      "last_pushed": "2026-07-21T03:43:04.825335",
-      "push_count": 1,
-      "last_score": 4,
-      "title": "被辞退了，准备到年底都不工作了，怎么玩呢？听听大家的建议",
-      "source": "V2EX"
-    },
-    "bdeef87d531f7837": {
-      "first_seen": "2026-07-21T03:43:04.825333",
-      "last_pushed": "2026-07-21T03:43:04.825333",
-      "push_count": 1,
-      "last_score": 4,
-      "title": "吃瓜吧。表弟骗了 50 多万，如何对账知道他在干嘛？",
-      "source": "V2EX"
-    },
-    "cfcea6db2dea706f": {
-      "first_seen": "2026-07-21T03:43:04.825331",
-      "last_pushed": "2026-07-21T03:43:04.825331",
-      "push_count": 1,
-      "last_score": 4,
-      "title": "如何让对象忙起来？",
-      "source": "V2EX"
-    },
-    "88d41013f1bcbb9d": {
-      "first_seen": "2026-07-21T03:43:04.825329",
-      "last_pushed": "2026-07-21T03:43:04.825329",
-      "push_count": 1,
-      "last_score": 4,
-      "title": "所以说，你们对大模型是一点黏性都没有的？",
-      "source": "V2EX"
-    },
-    "acdf641d983da92f": {
-      "first_seen": "2026-07-21T03:43:04.825328",
-      "last_pushed": "2026-07-21T03:43:04.825328",
-      "push_count": 1,
-      "last_score": 4,
-      "title": "普通人对重大疾病的无力",
-      "source": "V2EX"
-    },
-    "985c12a22a4f4e59": {
-      "first_seen": "2026-07-21T03:43:04.825326",
-      "last_pushed": "2026-07-21T03:43:04.825326",
-      "push_count": 1,
-      "last_score": 4,
-      "title": "如何解决在境外坐车，半路被蒙头，拉去缅北的场景问题",
-      "source": "V2EX"
-    },
-    "63d606d6ea385fb8": {
-      "first_seen": "2026-07-21T03:43:04.825324",
-      "last_pushed": "2026-07-21T03:43:04.825324",
-      "push_count": 1,
-      "last_score": 4,
-      "title": "早上在网上刷到好多吐槽深圳地铁的，全都是站外排长龙，不管你带不带包，都得排队",
-      "source": "V2EX"
-    },
-    "b0ecad84d1113ac0": {
-      "first_seen": "2026-07-21T03:43:04.825320",
-      "last_pushed": "2026-07-21T03:43:04.825320",
-      "push_count": 1,
-      "last_score": 5,
-      "title": "角落新声 | 把杂乱桌面收拾得像样，只需要一张桌垫",
-      "source": "少数派"
-    },
-    "bfa343afec8fc62f": {
-      "first_seen": "2026-07-21T03:43:04.825312",
-      "last_pushed": "2026-07-21T03:43:04.825312",
-      "push_count": 1,
-      "last_score": 5,
-      "title": "派早报：京沪高铁与京沪铁路试点提前 60 天预约购票等",
-      "source": "少数派"
-    },
-    "b22584a497585060": {
-      "first_seen": "2026-07-20T04:02:26.765891",
-      "last_pushed": "2026-07-20T04:02:26.765891",
-      "push_count": 1,
-      "last_score": 4,
-      "title": "Vibe Coding 副业四个月：成本超出收益，要放弃吗？",
-      "source": "V2EX"
-    },
-    "4aaeb87e11f6c996": {
-      "first_seen": "2026-07-20T04:02:26.765888",
-      "last_pushed": "2026-07-20T04:02:26.765888",
-      "push_count": 1,
-      "last_score": 4,
-      "title": "大家那里的城市，有没有看到广东揭阳狗狗旺旺的广告牌",
-      "source": "V2EX"
-    },
-    "301e85fcf7910840": {
-      "first_seen": "2026-07-20T04:02:26.765886",
-      "last_pushed": "2026-07-20T04:02:26.765886",
-      "push_count": 1,
-      "last_score": 4,
-      "title": "失业期间打了老婆脸颊和肩膀一下，直接判离婚是不是太冤枉了",
-      "source": "V2EX"
-    },
-    "a6eb4ba6414925ca": {
-      "first_seen": "2026-07-20T04:02:26.765884",
-      "last_pushed": "2026-07-20T04:02:26.765884",
-      "push_count": 1,
-      "last_score": 4,
-      "title": "Kimi K3 这波真的爆了，你们用着感觉怎么样？",
-      "source": "V2EX"
-    },
-    "43a5612bbcfb4791": {
-      "first_seen": "2026-07-20T04:02:26.765881",
-      "last_pushed": "2026-07-20T04:02:26.765881",
-      "push_count": 1,
-      "last_score": 4,
-      "title": "如果奔着结婚去的，你会有处女情节不？",
-      "source": "V2EX"
     }
   },
   "consecutive_empty": 0,
-  "last_update": "2026-12-29T07:00:59.017578"
+  "last_update": "2026-12-30T06:16:57.331232"
 }
